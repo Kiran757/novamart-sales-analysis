@@ -1,0 +1,1799 @@
+order_id,order_date,customer_id,customer_segment,region,channel,product_id,product_name,category,quantity,unit_price,discount_pct,revenue
+ORD-1000,2023-01-09,C0488,New,London,In-Store,P005,Electronics Item 5,Electronics,2,439.82,0.05,879.64
+ORD-1001,2023-01-09,C0132,New,London,In-Store,P036,Sports Item 6,Sports,1,105.04,0.05,105.04
+ORD-1002,2023-01-26,C0317,Returning,South,Online,P014,Clothing Item 4,Clothing,3,35.88,0,107.64
+ORD-1003,2023-01-21,C0674,New,West,Mobile App,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1004,2023-01-18,C0193,Returning,South,In-Store,P038,Sports Item 8,Sports,1,108.78,0.1,108.78
+ORD-1005,2023-01-25,C0494,Returning,North,Online,P041,Beauty Item 1,Beauty,1,56.35,0.05,56.35
+ORD-1006,2023-01-13,C0798,Returning,West,In-Store,P017,Clothing Item 7,Clothing,4,34.34,0.1,137.36
+ORD-1007,2023-01-18,C0369,VIP,London,In-Store,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-1008,2023-01-17,C0256,Returning,London,In-Store,P007,Electronics Item 7,Electronics,3,516.73,0.05,1550.19
+ORD-1009,2023-01-12,C0214,Returning,London,In-Store,P050,Beauty Item 10,Beauty,3,31.99,0.1,95.97
+ORD-1010,2023-01-12,C0597,New,London,In-Store,P020,Clothing Item 10,Clothing,1,14.9,0.05,14.9
+ORD-1011,2023-01-27,C0640,New,North,In-Store,P050,Beauty Item 10,Beauty,1,31.99,0.1,31.99
+ORD-1012,2023-01-28,C0508,Returning,London,Mobile App,P035,Sports Item 5,Sports,2,79.49,0.05,158.98
+ORD-1013,2023-01-22,C0121,New,London,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-1014,2023-01-19,C0438,VIP,West,In-Store,P001,Electronics Item 1,Electronics,1,391.88,0.05,391.88
+ORD-1015,2023-01-03,C0684,VIP,West,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1016,2023-01-19,C0578,Returning,East,In-Store,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-1017,2023-01-28,C0354,VIP,London,In-Store,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1018,2023-01-07,C0177,VIP,South,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-1019,2023-01-15,C0195,VIP,London,Mobile App,P007,Electronics Item 7,Electronics,1,462.34,0.15,462.34
+ORD-1020,2023-01-25,C0268,VIP,London,Online,P032,Sports Item 2,Sports,1,124.3,0.1,124.3
+ORD-1021,2023-01-13,C0669,Returning,North,Online,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-1022,2023-01-22,C0162,Returning,London,Online,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1023,2023-01-24,C0620,New,South,Online,P031,Sports Item 1,Sports,1,135.09,0.1,135.09
+ORD-1024,2023-01-03,C0683,New,London,Online,P005,Electronics Item 5,Electronics,2,462.97,0,925.94
+ORD-1025,2023-01-08,C0367,Returning,West,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1026,2023-01-07,C0423,New,London,Online,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-1027,2023-01-25,C0318,New,London,Online,P040,Sports Item 10,Sports,4,97.32,0.15,389.28
+ORD-1028,2023-01-17,C0656,New,South,Mobile App,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1029,2023-01-23,C0779,Returning,South,Mobile App,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-1030,2023-01-04,C0388,New,London,Online,P008,Electronics Item 8,Electronics,3,118.95,0.05,356.85
+ORD-1031,2023-01-20,C0152,Returning,South,Online,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1032,2023-01-03,C0552,New,London,In-Store,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-1033,2023-01-18,C0478,Returning,London,In-Store,P008,Electronics Item 8,Electronics,1,112.69,0.1,112.69
+ORD-1034,2023-01-19,C0140,Returning,West,Online,P003,Electronics Item 3,Electronics,1,200.72,0.1,200.72
+ORD-1035,2023-01-12,C0735,VIP,South,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1036,2023-01-24,C0125,VIP,North,Mobile App,P011,Clothing Item 1,Clothing,4,34.16,0.1,136.64
+ORD-1037,2023-01-06,C0373,VIP,London,Online,P027,Home & Garden Item 7,Home & Garden,2,37.2,0.1,74.4
+ORD-1038,2023-01-06,C0571,VIP,London,Online,P003,Electronics Item 3,Electronics,3,223.02,0,669.06
+ORD-1039,2023-01-12,C0171,New,South,In-Store,P015,Clothing Item 5,Clothing,1,79.08,0.05,79.08
+ORD-1040,2023-01-25,C0367,New,South,In-Store,P026,Home & Garden Item 6,Home & Garden,2,87.68,0.1,175.36
+ORD-1041,2023-01-06,C0421,Returning,West,Mobile App,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1042,2023-01-14,C0632,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,3,240.16,0,720.48
+ORD-1043,2023-01-26,C0438,VIP,West,In-Store,P048,Beauty Item 8,Beauty,2,29.46,0,58.92
+ORD-1044,2023-01-20,C0402,Returning,South,In-Store,P047,Beauty Item 7,Beauty,3,16.22,0.05,48.66
+ORD-1045,2023-01-18,C0408,Returning,North,Online,P025,Home & Garden Item 5,Home & Garden,2,216.14,0.1,432.28
+ORD-1046,2023-01-13,C0429,Returning,West,Online,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-1047,2023-01-15,C0186,New,East,In-Store,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-1048,2023-01-10,C0303,Returning,West,In-Store,P022,Home & Garden Item 2,Home & Garden,1,153.48,0.15,153.48
+ORD-1049,2023-01-05,C0744,Returning,North,Online,P031,Sports Item 1,Sports,2,142.59,0.05,285.18
+ORD-1050,2023-01-19,C0209,VIP,South,In-Store,P032,Sports Item 2,Sports,1,131.2,0.05,131.2
+ORD-1051,2023-01-25,C0224,New,East,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-1052,2023-01-15,C0727,VIP,North,In-Store,P034,Sports Item 4,Sports,4,158.25,0.1,633.0
+ORD-1053,2023-01-27,C0353,Returning,London,In-Store,P036,Sports Item 6,Sports,1,99.51,0.1,99.51
+ORD-1054,2023-01-27,C0340,Returning,London,In-Store,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-1055,2023-01-09,C0319,Returning,South,Mobile App,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1056,2023-01-03,C0698,Returning,East,Online,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-1057,2023-01-23,C0499,Returning,North,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-1058,2023-01-28,C0324,New,London,In-Store,P035,Sports Item 5,Sports,2,79.49,0.05,158.98
+ORD-1059,2023-01-09,C0578,Returning,East,Online,P022,Home & Garden Item 2,Home & Garden,2,171.54,0.05,343.08
+ORD-1060,2023-01-05,C0572,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,2,92.55,0.05,185.1
+ORD-1061,2023-01-06,C0384,VIP,North,Online,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-1062,2023-01-25,C0458,New,London,Online,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1063,2023-02-08,C0736,VIP,London,In-Store,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1064,2023-02-05,C0271,Returning,South,In-Store,P008,Electronics Item 8,Electronics,2,118.95,0.05,237.9
+ORD-1065,2023-02-20,C0419,Returning,London,In-Store,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-1066,2023-02-19,C0742,Returning,London,Mobile App,P026,Home & Garden Item 6,Home & Garden,3,97.42,0,292.26
+ORD-1067,2023-02-08,C0455,Returning,North,In-Store,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-1068,2023-02-18,C0601,Returning,East,Online,P033,Sports Item 3,Sports,2,108.12,0,216.24
+ORD-1069,2023-02-04,C0766,Returning,East,Online,P030,Home & Garden Item 10,Home & Garden,2,158.86,0,317.72
+ORD-1070,2023-02-09,C0374,Returning,London,Mobile App,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1071,2023-02-11,C0784,Returning,London,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1072,2023-02-13,C0710,Returning,South,In-Store,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-1073,2023-02-23,C0346,Returning,London,In-Store,P034,Sports Item 4,Sports,3,167.04,0.05,501.12
+ORD-1074,2023-02-23,C0413,Returning,East,In-Store,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-1075,2023-02-22,C0564,Returning,West,In-Store,P034,Sports Item 4,Sports,1,149.46,0.15,149.46
+ORD-1076,2023-02-09,C0289,Returning,South,Online,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1077,2023-02-07,C0298,VIP,South,In-Store,P047,Beauty Item 7,Beauty,2,16.22,0.05,32.44
+ORD-1078,2023-02-10,C0155,New,South,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-1079,2023-02-18,C0687,VIP,South,Mobile App,P041,Beauty Item 1,Beauty,3,59.32,0,177.96
+ORD-1080,2023-02-10,C0216,VIP,East,Online,P012,Clothing Item 2,Clothing,4,68.06,0,272.24
+ORD-1081,2023-02-27,C0411,Returning,North,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1082,2023-02-03,C0635,Returning,London,Online,P049,Beauty Item 9,Beauty,1,54.5,0,54.5
+ORD-1083,2023-02-13,C0724,Returning,East,Online,P038,Sports Item 8,Sports,4,120.87,0,483.48
+ORD-1084,2023-02-24,C0176,New,North,In-Store,P041,Beauty Item 1,Beauty,1,56.35,0.05,56.35
+ORD-1085,2023-02-06,C0564,New,North,In-Store,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-1086,2023-02-03,C0217,New,London,Mobile App,P041,Beauty Item 1,Beauty,2,53.39,0.1,106.78
+ORD-1087,2023-02-18,C0414,New,South,Online,P018,Clothing Item 8,Clothing,2,76.87,0,153.74
+ORD-1088,2023-02-20,C0378,Returning,London,In-Store,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1089,2023-02-17,C0356,Returning,West,Online,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-1090,2023-02-01,C0375,Returning,North,Mobile App,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1091,2023-02-19,C0546,VIP,North,In-Store,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1092,2023-02-21,C0264,Returning,London,Mobile App,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1093,2023-02-11,C0422,Returning,East,In-Store,P043,Beauty Item 3,Beauty,3,23.36,0.1,70.08
+ORD-1094,2023-02-09,C0655,New,South,Mobile App,P026,Home & Garden Item 6,Home & Garden,3,87.68,0.1,263.04
+ORD-1095,2023-02-15,C0152,Returning,East,Online,P024,Home & Garden Item 4,Home & Garden,2,55.76,0,111.52
+ORD-1096,2023-02-07,C0745,New,South,Online,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-1097,2023-02-20,C0216,VIP,London,In-Store,P020,Clothing Item 10,Clothing,2,15.68,0,31.36
+ORD-1098,2023-02-15,C0594,New,London,In-Store,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-1099,2023-02-16,C0171,New,South,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1100,2023-02-09,C0389,VIP,London,Mobile App,P022,Home & Garden Item 2,Home & Garden,3,180.57,0,541.71
+ORD-1101,2023-02-24,C0665,Returning,South,In-Store,P043,Beauty Item 3,Beauty,1,24.65,0.05,24.65
+ORD-1102,2023-02-25,C0520,Returning,West,In-Store,P021,Home & Garden Item 1,Home & Garden,3,174.54,0.15,523.62
+ORD-1103,2023-02-02,C0607,VIP,South,In-Store,P025,Home & Garden Item 5,Home & Garden,1,216.14,0.1,216.14
+ORD-1104,2023-02-02,C0638,Returning,North,Mobile App,P022,Home & Garden Item 2,Home & Garden,3,162.51,0.1,487.53
+ORD-1105,2023-02-15,C0371,Returning,North,Online,P042,Beauty Item 2,Beauty,4,13.21,0,52.84
+ORD-1106,2023-02-11,C0489,VIP,London,Online,P006,Electronics Item 6,Electronics,3,388.69,0.1,1166.07
+ORD-1107,2023-02-11,C0746,New,London,Mobile App,P032,Sports Item 2,Sports,3,138.11,0,414.33
+ORD-1108,2023-02-22,C0202,Returning,London,Mobile App,P048,Beauty Item 8,Beauty,1,25.04,0.15,25.04
+ORD-1109,2023-02-15,C0483,New,North,Online,P002,Electronics Item 2,Electronics,1,88.36,0.05,88.36
+ORD-1110,2023-02-14,C0491,Returning,North,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1111,2023-02-20,C0109,New,London,In-Store,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1112,2023-02-26,C0701,Returning,East,Online,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1113,2023-02-10,C0594,VIP,London,Online,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-1114,2023-02-04,C0505,VIP,South,In-Store,P037,Sports Item 7,Sports,1,145.88,0.05,145.88
+ORD-1115,2023-02-09,C0608,Returning,North,Mobile App,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1116,2023-02-27,C0735,Returning,London,Online,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-1117,2023-02-09,C0140,Returning,London,In-Store,P043,Beauty Item 3,Beauty,2,25.95,0,51.9
+ORD-1118,2023-02-10,C0525,New,London,Online,P024,Home & Garden Item 4,Home & Garden,2,55.76,0,111.52
+ORD-1119,2023-02-06,C0593,New,South,In-Store,P024,Home & Garden Item 4,Home & Garden,1,50.18,0.1,50.18
+ORD-1120,2023-02-26,C0331,Returning,South,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1121,2023-02-28,C0114,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,4,87.68,0.1,350.72
+ORD-1122,2023-02-09,C0480,Returning,West,In-Store,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1123,2023-02-04,C0164,New,London,In-Store,P040,Sports Item 10,Sports,3,103.04,0.1,309.12
+ORD-1124,2023-02-21,C0138,New,London,Mobile App,P020,Clothing Item 10,Clothing,2,15.68,0,31.36
+ORD-1125,2023-02-10,C0786,Returning,London,Online,P016,Clothing Item 6,Clothing,3,72.22,0,216.66
+ORD-1126,2023-02-24,C0601,New,London,In-Store,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-1127,2023-02-20,C0341,Returning,East,Mobile App,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-1128,2023-02-28,C0507,Returning,East,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,47.4,0.15,47.4
+ORD-1129,2023-02-09,C0121,Returning,South,Online,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-1130,2023-02-02,C0667,VIP,London,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1131,2023-02-07,C0248,New,West,In-Store,P015,Clothing Item 5,Clothing,1,74.92,0.1,74.92
+ORD-1132,2023-02-05,C0343,Returning,West,In-Store,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-1133,2023-02-19,C0165,New,South,Online,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-1134,2023-02-16,C0144,VIP,East,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1135,2023-02-24,C0590,New,London,Mobile App,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-1136,2023-03-04,C0229,New,West,Mobile App,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1137,2023-03-09,C0719,Returning,London,In-Store,P046,Beauty Item 6,Beauty,1,22.36,0.15,22.36
+ORD-1138,2023-03-14,C0562,New,North,In-Store,P042,Beauty Item 2,Beauty,2,12.55,0.05,25.1
+ORD-1139,2023-03-08,C0483,Returning,East,In-Store,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1140,2023-03-05,C0233,Returning,London,In-Store,P006,Electronics Item 6,Electronics,3,431.88,0,1295.64
+ORD-1141,2023-03-18,C0781,Returning,North,Mobile App,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-1142,2023-03-25,C0691,Returning,East,Mobile App,P004,Electronics Item 4,Electronics,4,186.27,0.05,745.08
+ORD-1143,2023-03-17,C0385,New,South,In-Store,P015,Clothing Item 5,Clothing,3,79.08,0.05,237.24
+ORD-1144,2023-03-19,C0758,Returning,South,Online,P036,Sports Item 6,Sports,4,99.51,0.1,398.04
+ORD-1145,2023-03-18,C0416,Returning,North,Mobile App,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-1146,2023-03-11,C0748,New,East,Online,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-1147,2023-03-01,C0681,Returning,North,In-Store,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-1148,2023-03-20,C0553,New,North,Online,P011,Clothing Item 1,Clothing,2,37.96,0,75.92
+ORD-1149,2023-03-22,C0390,Returning,East,In-Store,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-1150,2023-03-22,C0309,New,London,In-Store,P043,Beauty Item 3,Beauty,1,23.36,0.1,23.36
+ORD-1151,2023-03-10,C0279,Returning,London,In-Store,P049,Beauty Item 9,Beauty,1,54.5,0,54.5
+ORD-1152,2023-03-05,C0143,Returning,East,In-Store,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-1153,2023-03-14,C0527,Returning,North,Mobile App,P021,Home & Garden Item 1,Home & Garden,2,205.34,0,410.68
+ORD-1154,2023-03-10,C0470,Returning,North,Online,P021,Home & Garden Item 1,Home & Garden,1,184.81,0.1,184.81
+ORD-1155,2023-03-03,C0417,Returning,East,Online,P028,Home & Garden Item 8,Home & Garden,2,42.24,0,84.48
+ORD-1156,2023-03-24,C0298,Returning,South,Online,P011,Clothing Item 1,Clothing,1,36.06,0.05,36.06
+ORD-1157,2023-03-25,C0716,New,East,In-Store,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-1158,2023-03-05,C0693,Returning,London,In-Store,P012,Clothing Item 2,Clothing,4,64.66,0.05,258.64
+ORD-1159,2023-03-15,C0742,VIP,London,Mobile App,P042,Beauty Item 2,Beauty,2,12.55,0.05,25.1
+ORD-1160,2023-03-11,C0460,Returning,North,Online,P029,Home & Garden Item 9,Home & Garden,2,204.17,0.05,408.34
+ORD-1161,2023-03-17,C0192,VIP,North,In-Store,P003,Electronics Item 3,Electronics,1,200.72,0.1,200.72
+ORD-1162,2023-03-20,C0560,VIP,West,Online,P038,Sports Item 8,Sports,2,114.83,0.05,229.66
+ORD-1163,2023-03-26,C0205,New,West,Online,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-1164,2023-03-26,C0548,New,London,Online,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-1165,2023-03-15,C0712,Returning,West,In-Store,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1166,2023-03-02,C0772,New,London,In-Store,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1167,2023-03-20,C0771,Returning,London,Online,P038,Sports Item 8,Sports,2,108.78,0.1,217.56
+ORD-1168,2023-03-23,C0436,Returning,London,Online,P046,Beauty Item 6,Beauty,3,26.3,0,78.9
+ORD-1169,2023-03-27,C0620,Returning,North,In-Store,P048,Beauty Item 8,Beauty,4,26.51,0.1,106.04
+ORD-1170,2023-03-12,C0240,New,North,Online,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-1171,2023-03-05,C0777,Returning,North,In-Store,P007,Electronics Item 7,Electronics,1,516.73,0.05,516.73
+ORD-1172,2023-03-11,C0269,Returning,London,In-Store,P039,Sports Item 9,Sports,1,142.7,0.1,142.7
+ORD-1173,2023-03-24,C0559,Returning,East,Online,P044,Beauty Item 4,Beauty,2,25.72,0.15,51.44
+ORD-1174,2023-03-08,C0684,Returning,West,Online,P031,Sports Item 1,Sports,3,150.1,0,450.3
+ORD-1175,2023-03-15,C0304,New,East,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-1176,2023-03-26,C0205,Returning,London,Mobile App,P004,Electronics Item 4,Electronics,2,176.46,0.1,352.92
+ORD-1177,2023-03-23,C0625,Returning,London,Mobile App,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1178,2023-03-05,C0524,VIP,London,Online,P015,Clothing Item 5,Clothing,2,74.92,0.1,149.84
+ORD-1179,2023-03-02,C0201,New,East,Online,P025,Home & Garden Item 5,Home & Garden,4,240.16,0,960.64
+ORD-1180,2023-03-27,C0242,VIP,London,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1181,2023-03-25,C0253,New,London,Online,P001,Electronics Item 1,Electronics,3,412.5,0,1237.5
+ORD-1182,2023-03-18,C0529,New,London,In-Store,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-1183,2023-03-21,C0688,Returning,London,In-Store,P008,Electronics Item 8,Electronics,3,118.95,0.05,356.85
+ORD-1184,2023-03-08,C0780,Returning,London,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-1185,2023-03-22,C0619,Returning,North,Mobile App,P005,Electronics Item 5,Electronics,4,462.97,0,1851.88
+ORD-1186,2023-03-18,C0116,New,North,Mobile App,P003,Electronics Item 3,Electronics,2,189.57,0.15,379.14
+ORD-1187,2023-03-12,C0440,Returning,London,Online,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-1188,2023-03-05,C0746,Returning,North,In-Store,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-1189,2023-03-06,C0304,New,London,Online,P050,Beauty Item 10,Beauty,3,35.54,0,106.62
+ORD-1190,2023-03-02,C0762,New,South,Online,P026,Home & Garden Item 6,Home & Garden,4,97.42,0,389.68
+ORD-1191,2023-03-07,C0476,New,South,Mobile App,P004,Electronics Item 4,Electronics,3,196.07,0,588.21
+ORD-1192,2023-03-14,C0631,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1193,2023-03-09,C0205,New,London,In-Store,P006,Electronics Item 6,Electronics,1,367.1,0.15,367.1
+ORD-1194,2023-03-03,C0459,Returning,South,Online,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-1195,2023-03-15,C0158,Returning,North,Mobile App,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-1196,2023-03-03,C0246,VIP,London,Online,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-1197,2023-03-28,C0680,Returning,London,In-Store,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-1198,2023-03-02,C0507,Returning,London,In-Store,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-1199,2023-03-11,C0675,Returning,London,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1200,2023-03-04,C0602,Returning,South,Online,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-1201,2023-03-07,C0798,VIP,North,Mobile App,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-1202,2023-03-28,C0753,VIP,London,In-Store,P046,Beauty Item 6,Beauty,1,23.67,0.1,23.67
+ORD-1203,2023-03-06,C0469,Returning,London,In-Store,P008,Electronics Item 8,Electronics,4,118.95,0.05,475.8
+ORD-1204,2023-03-18,C0590,Returning,West,In-Store,P036,Sports Item 6,Sports,1,99.51,0.1,99.51
+ORD-1205,2023-03-17,C0560,Returning,East,Online,P037,Sports Item 7,Sports,1,130.53,0.15,130.53
+ORD-1206,2023-03-15,C0232,Returning,London,Online,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1207,2023-03-14,C0330,New,West,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1208,2023-03-12,C0228,Returning,London,In-Store,P019,Clothing Item 9,Clothing,3,94.99,0.05,284.97
+ORD-1209,2023-03-21,C0739,New,South,In-Store,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-1210,2023-03-24,C0756,New,London,Online,P037,Sports Item 7,Sports,1,138.2,0.1,138.2
+ORD-1211,2023-03-25,C0658,VIP,West,In-Store,P050,Beauty Item 10,Beauty,2,33.76,0.05,67.52
+ORD-1212,2023-03-10,C0174,New,London,Online,P016,Clothing Item 6,Clothing,2,68.61,0.05,137.22
+ORD-1213,2023-03-23,C0426,New,North,Online,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1214,2023-03-24,C0426,Returning,London,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1215,2023-03-08,C0730,VIP,East,Online,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-1216,2023-03-14,C0294,Returning,South,Mobile App,P011,Clothing Item 1,Clothing,2,34.16,0.1,68.32
+ORD-1217,2023-03-25,C0502,New,North,Mobile App,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-1218,2023-03-17,C0769,Returning,East,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1219,2023-03-22,C0474,Returning,East,In-Store,P007,Electronics Item 7,Electronics,1,489.54,0.1,489.54
+ORD-1220,2023-03-02,C0663,Returning,East,In-Store,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-1221,2023-03-09,C0447,Returning,London,In-Store,P040,Sports Item 10,Sports,1,97.32,0.15,97.32
+ORD-1222,2023-03-18,C0441,New,London,In-Store,P013,Clothing Item 3,Clothing,2,17.79,0,35.58
+ORD-1223,2023-04-26,C0502,Returning,East,In-Store,P039,Sports Item 9,Sports,3,142.7,0.1,428.1
+ORD-1224,2023-04-20,C0676,Returning,London,Online,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-1225,2023-04-10,C0744,Returning,East,Online,P022,Home & Garden Item 2,Home & Garden,2,153.48,0.15,306.96
+ORD-1226,2023-04-01,C0152,Returning,West,Online,P042,Beauty Item 2,Beauty,2,12.55,0.05,25.1
+ORD-1227,2023-04-19,C0132,Returning,West,In-Store,P047,Beauty Item 7,Beauty,2,15.36,0.1,30.72
+ORD-1228,2023-04-19,C0308,Returning,London,Online,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-1229,2023-04-14,C0312,New,West,In-Store,P031,Sports Item 1,Sports,3,142.59,0.05,427.77
+ORD-1230,2023-04-18,C0659,Returning,South,In-Store,P034,Sports Item 4,Sports,1,149.46,0.15,149.46
+ORD-1231,2023-04-12,C0296,Returning,London,Mobile App,P044,Beauty Item 4,Beauty,2,28.75,0.05,57.5
+ORD-1232,2023-04-08,C0600,Returning,South,Online,P020,Clothing Item 10,Clothing,2,14.9,0.05,29.8
+ORD-1233,2023-04-11,C0504,Returning,East,In-Store,P047,Beauty Item 7,Beauty,1,16.22,0.05,16.22
+ORD-1234,2023-04-27,C0552,Returning,East,In-Store,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-1235,2023-04-21,C0211,New,South,In-Store,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-1236,2023-04-20,C0153,Returning,London,Online,P004,Electronics Item 4,Electronics,2,196.07,0,392.14
+ORD-1237,2023-04-04,C0261,VIP,East,In-Store,P007,Electronics Item 7,Electronics,2,489.54,0.1,979.08
+ORD-1238,2023-04-14,C0428,VIP,London,Mobile App,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1239,2023-04-10,C0138,Returning,London,Mobile App,P006,Electronics Item 6,Electronics,2,431.88,0,863.76
+ORD-1240,2023-04-06,C0396,VIP,East,In-Store,P003,Electronics Item 3,Electronics,4,223.02,0,892.08
+ORD-1241,2023-04-02,C0636,Returning,North,In-Store,P007,Electronics Item 7,Electronics,3,543.93,0,1631.79
+ORD-1242,2023-04-16,C0266,New,London,Online,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1243,2023-04-24,C0790,New,East,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1244,2023-04-25,C0785,New,South,In-Store,P041,Beauty Item 1,Beauty,3,53.39,0.1,160.17
+ORD-1245,2023-04-04,C0557,Returning,South,Online,P021,Home & Garden Item 1,Home & Garden,3,205.34,0,616.02
+ORD-1246,2023-04-25,C0341,Returning,South,Online,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-1247,2023-04-02,C0418,Returning,London,In-Store,P011,Clothing Item 1,Clothing,1,34.16,0.1,34.16
+ORD-1248,2023-04-23,C0589,VIP,North,Mobile App,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1249,2023-04-05,C0650,Returning,East,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1250,2023-04-26,C0638,Returning,London,Online,P016,Clothing Item 6,Clothing,2,72.22,0,144.44
+ORD-1251,2023-04-15,C0307,VIP,West,Online,P037,Sports Item 7,Sports,1,138.2,0.1,138.2
+ORD-1252,2023-04-19,C0600,Returning,West,Online,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-1253,2023-04-03,C0159,Returning,London,Online,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-1254,2023-04-18,C0174,New,East,In-Store,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1255,2023-04-02,C0132,VIP,East,In-Store,P035,Sports Item 5,Sports,4,75.3,0.1,301.2
+ORD-1256,2023-04-10,C0491,Returning,East,In-Store,P050,Beauty Item 10,Beauty,2,31.99,0.1,63.98
+ORD-1257,2023-04-15,C0236,VIP,London,Mobile App,P025,Home & Garden Item 5,Home & Garden,1,204.14,0.15,204.14
+ORD-1258,2023-04-21,C0103,VIP,London,Online,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1259,2023-04-25,C0335,Returning,North,Online,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1260,2023-04-08,C0776,New,East,Online,P013,Clothing Item 3,Clothing,3,16.9,0.05,50.7
+ORD-1261,2023-04-14,C0557,Returning,London,Mobile App,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-1262,2023-04-20,C0322,New,London,Mobile App,P016,Clothing Item 6,Clothing,2,72.22,0,144.44
+ORD-1263,2023-04-25,C0689,VIP,London,Online,P033,Sports Item 3,Sports,4,108.12,0,432.48
+ORD-1264,2023-04-11,C0523,Returning,West,In-Store,P021,Home & Garden Item 1,Home & Garden,1,184.81,0.1,184.81
+ORD-1265,2023-04-10,C0607,Returning,South,In-Store,P038,Sports Item 8,Sports,3,108.78,0.1,326.34
+ORD-1266,2023-04-02,C0518,Returning,London,Mobile App,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-1267,2023-04-05,C0247,Returning,South,Online,P035,Sports Item 5,Sports,1,75.3,0.1,75.3
+ORD-1268,2023-04-26,C0348,New,East,Online,P027,Home & Garden Item 7,Home & Garden,4,41.33,0,165.32
+ORD-1269,2023-04-09,C0374,New,South,In-Store,P029,Home & Garden Item 9,Home & Garden,3,204.17,0.05,612.51
+ORD-1270,2023-04-13,C0590,Returning,London,In-Store,P005,Electronics Item 5,Electronics,1,439.82,0.05,439.82
+ORD-1271,2023-04-07,C0590,Returning,London,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-1272,2023-04-08,C0646,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,3,92.55,0.05,277.65
+ORD-1273,2023-04-21,C0580,VIP,East,Online,P033,Sports Item 3,Sports,3,108.12,0,324.36
+ORD-1274,2023-04-25,C0249,VIP,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1275,2023-04-01,C0335,New,South,Mobile App,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-1276,2023-04-13,C0600,New,West,Online,P036,Sports Item 6,Sports,2,105.04,0.05,210.08
+ORD-1277,2023-04-24,C0288,Returning,London,In-Store,P011,Clothing Item 1,Clothing,2,37.96,0,75.92
+ORD-1278,2023-04-18,C0784,VIP,London,Mobile App,P034,Sports Item 4,Sports,1,158.25,0.1,158.25
+ORD-1279,2023-04-02,C0617,New,London,Online,P041,Beauty Item 1,Beauty,1,56.35,0.05,56.35
+ORD-1280,2023-04-15,C0644,New,East,In-Store,P043,Beauty Item 3,Beauty,3,23.36,0.1,70.08
+ORD-1281,2023-04-18,C0790,New,East,Online,P047,Beauty Item 7,Beauty,1,14.51,0.15,14.51
+ORD-1282,2023-04-14,C0734,New,London,Mobile App,P007,Electronics Item 7,Electronics,3,543.93,0,1631.79
+ORD-1283,2023-04-17,C0349,Returning,South,Online,P026,Home & Garden Item 6,Home & Garden,1,82.81,0.15,82.81
+ORD-1284,2023-04-23,C0488,New,South,In-Store,P006,Electronics Item 6,Electronics,2,388.69,0.1,777.38
+ORD-1285,2023-04-13,C0760,VIP,West,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-1286,2023-04-26,C0680,New,South,Mobile App,P007,Electronics Item 7,Electronics,3,489.54,0.1,1468.62
+ORD-1287,2023-04-16,C0133,Returning,South,Mobile App,P044,Beauty Item 4,Beauty,3,27.23,0.1,81.69
+ORD-1288,2023-04-06,C0507,Returning,London,Online,P014,Clothing Item 4,Clothing,2,34.09,0.05,68.18
+ORD-1289,2023-04-03,C0243,Returning,South,In-Store,P037,Sports Item 7,Sports,3,138.2,0.1,414.6
+ORD-1290,2023-04-26,C0177,New,London,In-Store,P033,Sports Item 3,Sports,2,108.12,0,216.24
+ORD-1291,2023-04-11,C0561,New,London,In-Store,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-1292,2023-05-13,C0175,New,East,In-Store,P043,Beauty Item 3,Beauty,1,24.65,0.05,24.65
+ORD-1293,2023-05-03,C0193,Returning,South,Online,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-1294,2023-05-01,C0559,New,London,Online,P049,Beauty Item 9,Beauty,1,54.5,0,54.5
+ORD-1295,2023-05-18,C0432,Returning,West,Online,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-1296,2023-05-28,C0348,Returning,East,Online,P025,Home & Garden Item 5,Home & Garden,2,228.15,0.05,456.3
+ORD-1297,2023-05-19,C0545,New,West,In-Store,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-1298,2023-05-09,C0731,Returning,East,In-Store,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-1299,2023-05-07,C0437,Returning,East,Online,P001,Electronics Item 1,Electronics,3,412.5,0,1237.5
+ORD-1300,2023-05-15,C0305,VIP,South,In-Store,P042,Beauty Item 2,Beauty,4,13.21,0,52.84
+ORD-1301,2023-05-16,C0689,Returning,South,Mobile App,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-1302,2023-05-26,C0658,New,South,Online,P026,Home & Garden Item 6,Home & Garden,1,87.68,0.1,87.68
+ORD-1303,2023-05-06,C0170,New,London,In-Store,P047,Beauty Item 7,Beauty,1,16.22,0.05,16.22
+ORD-1304,2023-05-27,C0533,Returning,London,In-Store,P044,Beauty Item 4,Beauty,1,28.75,0.05,28.75
+ORD-1305,2023-05-26,C0528,Returning,East,Online,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-1306,2023-05-18,C0187,Returning,North,Mobile App,P045,Beauty Item 5,Beauty,3,15.59,0,46.77
+ORD-1307,2023-05-04,C0762,Returning,London,In-Store,P023,Home & Garden Item 3,Home & Garden,1,93.35,0.05,93.35
+ORD-1308,2023-05-13,C0631,New,London,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-1309,2023-05-18,C0254,Returning,West,In-Store,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-1310,2023-05-12,C0245,VIP,London,In-Store,P019,Clothing Item 9,Clothing,1,84.99,0.15,84.99
+ORD-1311,2023-05-12,C0563,Returning,South,In-Store,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-1312,2023-05-11,C0793,Returning,North,Online,P046,Beauty Item 6,Beauty,1,23.67,0.1,23.67
+ORD-1313,2023-05-26,C0536,Returning,North,Mobile App,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-1314,2023-05-15,C0728,Returning,South,Online,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-1315,2023-05-07,C0164,Returning,East,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-1316,2023-05-19,C0786,New,North,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1317,2023-05-28,C0456,Returning,West,Mobile App,P021,Home & Garden Item 1,Home & Garden,2,195.07,0.05,390.14
+ORD-1318,2023-05-12,C0237,New,London,In-Store,P044,Beauty Item 4,Beauty,2,28.75,0.05,57.5
+ORD-1319,2023-05-11,C0710,Returning,North,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1320,2023-05-05,C0277,Returning,West,Online,P032,Sports Item 2,Sports,2,131.2,0.05,262.4
+ORD-1321,2023-05-18,C0467,New,North,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1322,2023-05-01,C0603,Returning,West,Online,P025,Home & Garden Item 5,Home & Garden,4,240.16,0,960.64
+ORD-1323,2023-05-14,C0399,Returning,London,Online,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-1324,2023-05-02,C0623,Returning,South,In-Store,P011,Clothing Item 1,Clothing,2,36.06,0.05,72.12
+ORD-1325,2023-05-04,C0142,VIP,West,Online,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-1326,2023-05-25,C0133,New,London,In-Store,P028,Home & Garden Item 8,Home & Garden,1,38.02,0.1,38.02
+ORD-1327,2023-05-15,C0342,Returning,South,Mobile App,P006,Electronics Item 6,Electronics,1,367.1,0.15,367.1
+ORD-1328,2023-05-07,C0311,Returning,London,In-Store,P023,Home & Garden Item 3,Home & Garden,3,93.35,0.05,280.05
+ORD-1329,2023-05-27,C0399,New,South,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1330,2023-05-10,C0521,New,West,Mobile App,P033,Sports Item 3,Sports,4,102.71,0.05,410.84
+ORD-1331,2023-05-02,C0429,New,London,Mobile App,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1332,2023-05-27,C0562,Returning,South,In-Store,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1333,2023-05-03,C0477,Returning,London,Mobile App,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1334,2023-05-15,C0569,New,London,Online,P001,Electronics Item 1,Electronics,3,371.25,0.1,1113.75
+ORD-1335,2023-05-21,C0316,VIP,London,Online,P005,Electronics Item 5,Electronics,2,462.97,0,925.94
+ORD-1336,2023-05-16,C0798,Returning,South,In-Store,P022,Home & Garden Item 2,Home & Garden,1,162.51,0.1,162.51
+ORD-1337,2023-05-25,C0567,New,North,Online,P030,Home & Garden Item 10,Home & Garden,1,142.97,0.1,142.97
+ORD-1338,2023-05-01,C0380,Returning,London,Online,P045,Beauty Item 5,Beauty,3,14.03,0.1,42.09
+ORD-1339,2023-05-03,C0740,New,London,Online,P024,Home & Garden Item 4,Home & Garden,2,52.97,0.05,105.94
+ORD-1340,2023-05-10,C0235,Returning,London,In-Store,P028,Home & Garden Item 8,Home & Garden,2,40.13,0.05,80.26
+ORD-1341,2023-05-19,C0235,VIP,South,In-Store,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-1342,2023-05-16,C0406,Returning,North,Online,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-1343,2023-05-05,C0724,Returning,East,In-Store,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-1344,2023-05-21,C0553,Returning,North,Online,P014,Clothing Item 4,Clothing,2,35.88,0,71.76
+ORD-1345,2023-05-28,C0539,Returning,South,Mobile App,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1346,2023-05-11,C0722,Returning,London,Online,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1347,2023-05-10,C0501,New,London,In-Store,P043,Beauty Item 3,Beauty,3,24.65,0.05,73.95
+ORD-1348,2023-05-10,C0640,Returning,London,In-Store,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-1349,2023-05-01,C0659,Returning,London,Mobile App,P009,Electronics Item 9,Electronics,1,269.46,0.1,269.46
+ORD-1350,2023-05-22,C0161,New,North,In-Store,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1351,2023-05-26,C0184,Returning,East,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-1352,2023-05-21,C0259,VIP,West,In-Store,P018,Clothing Item 8,Clothing,1,69.18,0.1,69.18
+ORD-1353,2023-05-18,C0344,Returning,South,In-Store,P049,Beauty Item 9,Beauty,3,51.77,0.05,155.31
+ORD-1354,2023-05-02,C0773,Returning,South,Mobile App,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-1355,2023-05-24,C0635,VIP,North,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1356,2023-05-17,C0220,Returning,London,In-Store,P011,Clothing Item 1,Clothing,1,34.16,0.1,34.16
+ORD-1357,2023-05-25,C0690,Returning,London,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-1358,2023-05-21,C0205,New,North,In-Store,P024,Home & Garden Item 4,Home & Garden,1,50.18,0.1,50.18
+ORD-1359,2023-05-19,C0350,VIP,London,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-1360,2023-06-02,C0771,New,East,Online,P010,Electronics Item 10,Electronics,1,81.17,0.15,81.17
+ORD-1361,2023-06-14,C0222,Returning,South,Online,P047,Beauty Item 7,Beauty,1,15.36,0.1,15.36
+ORD-1362,2023-06-17,C0170,VIP,London,Online,P015,Clothing Item 5,Clothing,2,70.75,0.15,141.5
+ORD-1363,2023-06-15,C0677,New,London,In-Store,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1364,2023-06-26,C0659,Returning,South,In-Store,P030,Home & Garden Item 10,Home & Garden,1,135.03,0.15,135.03
+ORD-1365,2023-06-25,C0109,Returning,London,Online,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-1366,2023-06-11,C0603,New,North,In-Store,P048,Beauty Item 8,Beauty,2,27.99,0.05,55.98
+ORD-1367,2023-06-02,C0632,VIP,London,Online,P018,Clothing Item 8,Clothing,1,69.18,0.1,69.18
+ORD-1368,2023-06-14,C0503,New,London,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-1369,2023-06-03,C0422,New,West,Online,P043,Beauty Item 3,Beauty,4,25.95,0,103.8
+ORD-1370,2023-06-26,C0698,New,East,In-Store,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-1371,2023-06-04,C0312,Returning,North,Online,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-1372,2023-06-15,C0717,Returning,South,Online,P008,Electronics Item 8,Electronics,1,112.69,0.1,112.69
+ORD-1373,2023-06-02,C0625,Returning,South,Mobile App,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1374,2023-06-02,C0663,Returning,London,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1375,2023-06-08,C0327,Returning,North,Online,P009,Electronics Item 9,Electronics,1,299.4,0,299.4
+ORD-1376,2023-06-05,C0365,Returning,South,Online,P044,Beauty Item 4,Beauty,2,28.75,0.05,57.5
+ORD-1377,2023-06-27,C0439,New,North,Mobile App,P013,Clothing Item 3,Clothing,3,17.79,0,53.37
+ORD-1378,2023-06-04,C0491,Returning,North,In-Store,P011,Clothing Item 1,Clothing,3,36.06,0.05,108.18
+ORD-1379,2023-06-22,C0728,New,East,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1380,2023-06-20,C0240,New,London,In-Store,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1381,2023-06-14,C0119,Returning,South,Mobile App,P034,Sports Item 4,Sports,1,149.46,0.15,149.46
+ORD-1382,2023-06-13,C0429,Returning,London,Online,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-1383,2023-06-13,C0159,Returning,South,Online,P039,Sports Item 9,Sports,1,142.7,0.1,142.7
+ORD-1384,2023-06-26,C0346,New,London,In-Store,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1385,2023-06-09,C0497,VIP,West,In-Store,P048,Beauty Item 8,Beauty,1,25.04,0.15,25.04
+ORD-1386,2023-06-12,C0467,VIP,London,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1387,2023-06-19,C0604,VIP,North,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1388,2023-06-18,C0439,Returning,South,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1389,2023-06-20,C0160,VIP,South,Online,P046,Beauty Item 6,Beauty,1,23.67,0.1,23.67
+ORD-1390,2023-06-01,C0482,VIP,North,In-Store,P010,Electronics Item 10,Electronics,2,85.94,0.1,171.88
+ORD-1391,2023-06-23,C0547,VIP,London,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1392,2023-06-26,C0465,VIP,London,In-Store,P021,Home & Garden Item 1,Home & Garden,1,174.54,0.15,174.54
+ORD-1393,2023-06-08,C0686,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1394,2023-06-13,C0326,VIP,London,In-Store,P037,Sports Item 7,Sports,1,138.2,0.1,138.2
+ORD-1395,2023-06-21,C0427,Returning,West,Mobile App,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1396,2023-06-06,C0111,Returning,London,Mobile App,P046,Beauty Item 6,Beauty,2,24.98,0.05,49.96
+ORD-1397,2023-06-09,C0529,Returning,South,In-Store,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1398,2023-06-06,C0691,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,1,216.14,0.1,216.14
+ORD-1399,2023-06-21,C0426,New,London,Online,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-1400,2023-06-09,C0195,New,London,Online,P011,Clothing Item 1,Clothing,3,37.96,0,113.88
+ORD-1401,2023-06-11,C0544,Returning,West,In-Store,P031,Sports Item 1,Sports,2,142.59,0.05,285.18
+ORD-1402,2023-06-06,C0653,VIP,North,Online,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-1403,2023-06-09,C0257,VIP,London,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1404,2023-06-02,C0199,Returning,East,Online,P019,Clothing Item 9,Clothing,2,94.99,0.05,189.98
+ORD-1405,2023-06-01,C0776,Returning,South,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1406,2023-06-09,C0550,New,North,In-Store,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1407,2023-06-15,C0452,New,South,In-Store,P037,Sports Item 7,Sports,1,145.88,0.05,145.88
+ORD-1408,2023-06-26,C0635,Returning,West,Mobile App,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1409,2023-06-14,C0135,Returning,London,In-Store,P031,Sports Item 1,Sports,2,150.1,0,300.2
+ORD-1410,2023-06-17,C0277,Returning,West,In-Store,P037,Sports Item 7,Sports,2,145.88,0.05,291.76
+ORD-1411,2023-06-06,C0742,New,London,In-Store,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-1412,2023-06-05,C0506,Returning,London,Online,P047,Beauty Item 7,Beauty,3,17.07,0,51.21
+ORD-1413,2023-06-18,C0701,Returning,South,Online,P030,Home & Garden Item 10,Home & Garden,3,158.86,0,476.58
+ORD-1414,2023-06-17,C0202,Returning,London,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1415,2023-06-04,C0370,VIP,West,Online,P019,Clothing Item 9,Clothing,3,89.99,0.1,269.97
+ORD-1416,2023-06-13,C0511,Returning,London,In-Store,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1417,2023-06-02,C0481,VIP,East,Mobile App,P045,Beauty Item 5,Beauty,1,14.81,0.05,14.81
+ORD-1418,2023-06-01,C0333,New,South,In-Store,P020,Clothing Item 10,Clothing,1,14.9,0.05,14.9
+ORD-1419,2023-06-05,C0292,Returning,South,In-Store,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1420,2023-06-15,C0262,New,South,In-Store,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-1421,2023-06-03,C0305,New,South,In-Store,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-1422,2023-06-27,C0575,New,North,Online,P004,Electronics Item 4,Electronics,3,186.27,0.05,558.81
+ORD-1423,2023-06-17,C0281,Returning,East,Mobile App,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1424,2023-06-28,C0391,Returning,East,In-Store,P023,Home & Garden Item 3,Home & Garden,1,88.43,0.1,88.43
+ORD-1425,2023-06-01,C0330,New,East,Online,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1426,2023-06-22,C0235,New,South,In-Store,P033,Sports Item 3,Sports,1,102.71,0.05,102.71
+ORD-1427,2023-06-21,C0758,VIP,North,In-Store,P015,Clothing Item 5,Clothing,1,74.92,0.1,74.92
+ORD-1428,2023-06-09,C0633,Returning,East,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1429,2023-06-27,C0762,Returning,London,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-1430,2023-06-20,C0432,New,London,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1431,2023-06-28,C0714,VIP,South,In-Store,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-1432,2023-06-13,C0514,VIP,London,In-Store,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1433,2023-06-13,C0753,Returning,London,In-Store,P037,Sports Item 7,Sports,2,145.88,0.05,291.76
+ORD-1434,2023-06-26,C0671,VIP,East,Mobile App,P023,Home & Garden Item 3,Home & Garden,1,88.43,0.1,88.43
+ORD-1435,2023-06-06,C0796,New,South,In-Store,P048,Beauty Item 8,Beauty,1,26.51,0.1,26.51
+ORD-1436,2023-06-11,C0439,Returning,London,Online,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-1437,2023-06-12,C0735,Returning,South,Online,P008,Electronics Item 8,Electronics,1,112.69,0.1,112.69
+ORD-1438,2023-06-03,C0155,New,East,Online,P008,Electronics Item 8,Electronics,3,125.21,0,375.63
+ORD-1439,2023-06-28,C0568,VIP,London,Online,P013,Clothing Item 3,Clothing,1,15.12,0.15,15.12
+ORD-1440,2023-06-05,C0159,Returning,South,In-Store,P050,Beauty Item 10,Beauty,1,31.99,0.1,31.99
+ORD-1441,2023-06-01,C0190,Returning,East,Online,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-1442,2023-06-05,C0482,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1443,2023-06-01,C0452,New,London,In-Store,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-1444,2023-06-10,C0397,New,North,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1445,2023-06-15,C0601,VIP,London,In-Store,P022,Home & Garden Item 2,Home & Garden,1,171.54,0.05,171.54
+ORD-1446,2023-06-12,C0316,VIP,London,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1447,2023-06-24,C0361,VIP,North,In-Store,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-1448,2023-07-20,C0226,Returning,London,In-Store,P042,Beauty Item 2,Beauty,3,13.21,0,39.63
+ORD-1449,2023-07-18,C0778,Returning,South,In-Store,P014,Clothing Item 4,Clothing,2,34.09,0.05,68.18
+ORD-1450,2023-07-17,C0389,Returning,South,In-Store,P009,Electronics Item 9,Electronics,1,269.46,0.1,269.46
+ORD-1451,2023-07-04,C0519,New,London,In-Store,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-1452,2023-07-10,C0191,New,North,In-Store,P014,Clothing Item 4,Clothing,2,35.88,0,71.76
+ORD-1453,2023-07-04,C0362,Returning,London,In-Store,P010,Electronics Item 10,Electronics,3,90.72,0.05,272.16
+ORD-1454,2023-07-21,C0140,VIP,South,Mobile App,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1455,2023-07-28,C0109,VIP,South,In-Store,P021,Home & Garden Item 1,Home & Garden,1,184.81,0.1,184.81
+ORD-1456,2023-07-28,C0195,VIP,North,In-Store,P022,Home & Garden Item 2,Home & Garden,1,171.54,0.05,171.54
+ORD-1457,2023-07-12,C0589,VIP,London,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1458,2023-07-26,C0263,New,East,Mobile App,P011,Clothing Item 1,Clothing,1,36.06,0.05,36.06
+ORD-1459,2023-07-04,C0129,Returning,East,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1460,2023-07-28,C0164,Returning,London,In-Store,P009,Electronics Item 9,Electronics,1,269.46,0.1,269.46
+ORD-1461,2023-07-09,C0329,Returning,London,Online,P044,Beauty Item 4,Beauty,1,28.75,0.05,28.75
+ORD-1462,2023-07-22,C0454,New,London,In-Store,P045,Beauty Item 5,Beauty,2,14.81,0.05,29.62
+ORD-1463,2023-07-22,C0260,New,London,Online,P036,Sports Item 6,Sports,3,105.04,0.05,315.12
+ORD-1464,2023-07-17,C0384,New,London,Mobile App,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-1465,2023-07-02,C0558,VIP,West,In-Store,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-1466,2023-07-03,C0513,New,London,Online,P008,Electronics Item 8,Electronics,4,118.95,0.05,475.8
+ORD-1467,2023-07-14,C0675,VIP,North,In-Store,P006,Electronics Item 6,Electronics,2,367.1,0.15,734.2
+ORD-1468,2023-07-07,C0673,Returning,London,In-Store,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-1469,2023-07-25,C0102,Returning,London,In-Store,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-1470,2023-07-11,C0604,VIP,East,In-Store,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1471,2023-07-05,C0502,VIP,London,In-Store,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-1472,2023-07-07,C0788,Returning,East,In-Store,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-1473,2023-07-19,C0610,New,North,Mobile App,P030,Home & Garden Item 10,Home & Garden,2,135.03,0.15,270.06
+ORD-1474,2023-07-01,C0281,Returning,West,Online,P028,Home & Garden Item 8,Home & Garden,3,42.24,0,126.72
+ORD-1475,2023-07-23,C0493,Returning,West,In-Store,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-1476,2023-07-14,C0401,Returning,London,Mobile App,P049,Beauty Item 9,Beauty,1,54.5,0,54.5
+ORD-1477,2023-07-15,C0660,New,London,Online,P039,Sports Item 9,Sports,2,150.63,0.05,301.26
+ORD-1478,2023-07-28,C0453,New,South,In-Store,P036,Sports Item 6,Sports,2,105.04,0.05,210.08
+ORD-1479,2023-07-22,C0460,New,North,In-Store,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-1480,2023-07-18,C0532,Returning,West,In-Store,P043,Beauty Item 3,Beauty,2,23.36,0.1,46.72
+ORD-1481,2023-07-26,C0264,New,North,Online,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1482,2023-07-10,C0133,Returning,London,Online,P004,Electronics Item 4,Electronics,2,196.07,0,392.14
+ORD-1483,2023-07-12,C0674,Returning,London,Online,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-1484,2023-07-13,C0420,Returning,South,In-Store,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-1485,2023-07-18,C0748,VIP,North,In-Store,P013,Clothing Item 3,Clothing,2,16.01,0.1,32.02
+ORD-1486,2023-07-23,C0298,Returning,London,Online,P038,Sports Item 8,Sports,1,114.83,0.05,114.83
+ORD-1487,2023-07-10,C0486,Returning,East,Mobile App,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1488,2023-07-02,C0258,Returning,East,In-Store,P009,Electronics Item 9,Electronics,1,269.46,0.1,269.46
+ORD-1489,2023-07-02,C0408,VIP,North,Online,P004,Electronics Item 4,Electronics,2,186.27,0.05,372.54
+ORD-1490,2023-07-16,C0169,New,London,In-Store,P005,Electronics Item 5,Electronics,2,462.97,0,925.94
+ORD-1491,2023-07-26,C0779,VIP,West,Online,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1492,2023-07-11,C0764,Returning,South,Online,P049,Beauty Item 9,Beauty,2,54.5,0,109.0
+ORD-1493,2023-07-01,C0140,Returning,North,Online,P016,Clothing Item 6,Clothing,3,68.61,0.05,205.83
+ORD-1494,2023-07-22,C0629,New,London,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1495,2023-07-27,C0626,New,London,In-Store,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-1496,2023-07-03,C0786,New,London,Online,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1497,2023-07-21,C0545,VIP,London,Mobile App,P028,Home & Garden Item 8,Home & Garden,3,42.24,0,126.72
+ORD-1498,2023-07-21,C0189,Returning,London,Online,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1499,2023-07-03,C0561,Returning,North,In-Store,P036,Sports Item 6,Sports,1,99.51,0.1,99.51
+ORD-1500,2023-07-21,C0733,Returning,East,Online,P025,Home & Garden Item 5,Home & Garden,2,240.16,0,480.32
+ORD-1501,2023-07-03,C0408,New,London,In-Store,P045,Beauty Item 5,Beauty,3,14.81,0.05,44.43
+ORD-1502,2023-07-20,C0325,New,North,In-Store,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-1503,2023-07-05,C0763,VIP,London,In-Store,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-1504,2023-07-12,C0503,Returning,London,Online,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-1505,2023-07-18,C0522,Returning,West,Online,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-1506,2023-07-21,C0285,New,London,Online,P012,Clothing Item 2,Clothing,1,61.25,0.1,61.25
+ORD-1507,2023-07-22,C0662,Returning,London,Mobile App,P049,Beauty Item 9,Beauty,3,46.32,0.15,138.96
+ORD-1508,2023-07-03,C0465,VIP,South,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1509,2023-07-05,C0561,Returning,London,Online,P019,Clothing Item 9,Clothing,2,89.99,0.1,179.98
+ORD-1510,2023-07-11,C0538,VIP,London,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1511,2023-07-06,C0468,New,North,Online,P015,Clothing Item 5,Clothing,2,79.08,0.05,158.16
+ORD-1512,2023-07-05,C0664,Returning,London,Online,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1513,2023-07-04,C0741,New,North,In-Store,P018,Clothing Item 8,Clothing,3,73.03,0.05,219.09
+ORD-1514,2023-07-03,C0704,Returning,London,Mobile App,P033,Sports Item 3,Sports,2,97.31,0.1,194.62
+ORD-1515,2023-07-07,C0501,New,London,In-Store,P035,Sports Item 5,Sports,3,79.49,0.05,238.47
+ORD-1516,2023-07-08,C0110,Returning,London,In-Store,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-1517,2023-07-22,C0263,New,South,Mobile App,P040,Sports Item 10,Sports,2,108.77,0.05,217.54
+ORD-1518,2023-07-06,C0599,New,West,In-Store,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-1519,2023-07-08,C0497,Returning,North,Online,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-1520,2023-07-16,C0633,Returning,London,Mobile App,P003,Electronics Item 3,Electronics,4,223.02,0,892.08
+ORD-1521,2023-07-21,C0701,Returning,London,In-Store,P017,Clothing Item 7,Clothing,2,38.15,0,76.3
+ORD-1522,2023-07-21,C0461,Returning,London,Online,P017,Clothing Item 7,Clothing,1,34.34,0.1,34.34
+ORD-1523,2023-07-27,C0335,Returning,London,In-Store,P031,Sports Item 1,Sports,3,135.09,0.1,405.27
+ORD-1524,2023-07-03,C0221,Returning,West,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1525,2023-07-22,C0762,Returning,South,In-Store,P047,Beauty Item 7,Beauty,1,16.22,0.05,16.22
+ORD-1526,2023-07-27,C0140,Returning,East,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1527,2023-07-19,C0752,VIP,North,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1528,2023-07-01,C0593,Returning,London,In-Store,P019,Clothing Item 9,Clothing,3,94.99,0.05,284.97
+ORD-1529,2023-07-06,C0775,New,South,Online,P010,Electronics Item 10,Electronics,2,85.94,0.1,171.88
+ORD-1530,2023-07-17,C0235,Returning,South,In-Store,P022,Home & Garden Item 2,Home & Garden,3,180.57,0,541.71
+ORD-1531,2023-07-04,C0729,New,North,In-Store,P033,Sports Item 3,Sports,2,97.31,0.1,194.62
+ORD-1532,2023-07-20,C0652,VIP,North,In-Store,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-1533,2023-07-27,C0144,Returning,North,Mobile App,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1534,2023-07-23,C0689,Returning,West,Online,P031,Sports Item 1,Sports,2,150.1,0,300.2
+ORD-1535,2023-07-04,C0656,New,East,Online,P050,Beauty Item 10,Beauty,1,31.99,0.1,31.99
+ORD-1536,2023-07-14,C0107,New,South,Online,P048,Beauty Item 8,Beauty,2,29.46,0,58.92
+ORD-1537,2023-07-13,C0367,Returning,London,In-Store,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-1538,2023-08-28,C0670,Returning,West,In-Store,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-1539,2023-08-16,C0241,Returning,North,In-Store,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-1540,2023-08-28,C0319,New,London,Online,P015,Clothing Item 5,Clothing,1,79.08,0.05,79.08
+ORD-1541,2023-08-17,C0498,New,East,Online,P036,Sports Item 6,Sports,2,105.04,0.05,210.08
+ORD-1542,2023-08-21,C0369,New,North,Online,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-1543,2023-08-08,C0711,Returning,East,In-Store,P047,Beauty Item 7,Beauty,1,14.51,0.15,14.51
+ORD-1544,2023-08-02,C0630,VIP,London,In-Store,P041,Beauty Item 1,Beauty,1,53.39,0.1,53.39
+ORD-1545,2023-08-10,C0344,New,South,In-Store,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1546,2023-08-21,C0700,Returning,North,Online,P018,Clothing Item 8,Clothing,2,76.87,0,153.74
+ORD-1547,2023-08-07,C0696,Returning,West,In-Store,P005,Electronics Item 5,Electronics,3,439.82,0.05,1319.46
+ORD-1548,2023-08-12,C0367,Returning,East,In-Store,P015,Clothing Item 5,Clothing,2,74.92,0.1,149.84
+ORD-1549,2023-08-06,C0625,New,East,Online,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1550,2023-08-09,C0349,Returning,London,In-Store,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-1551,2023-08-25,C0169,New,South,In-Store,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1552,2023-08-13,C0461,Returning,London,Mobile App,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-1553,2023-08-17,C0177,VIP,West,In-Store,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-1554,2023-08-18,C0294,Returning,London,In-Store,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1555,2023-08-16,C0355,New,London,Online,P016,Clothing Item 6,Clothing,3,72.22,0,216.66
+ORD-1556,2023-08-27,C0604,VIP,London,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1557,2023-08-20,C0688,Returning,North,Mobile App,P003,Electronics Item 3,Electronics,3,223.02,0,669.06
+ORD-1558,2023-08-28,C0690,New,South,Online,P049,Beauty Item 9,Beauty,3,54.5,0,163.5
+ORD-1559,2023-08-05,C0278,VIP,North,In-Store,P031,Sports Item 1,Sports,3,150.1,0,450.3
+ORD-1560,2023-08-15,C0203,Returning,London,In-Store,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-1561,2023-08-11,C0727,Returning,East,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-1562,2023-08-11,C0561,Returning,East,In-Store,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-1563,2023-08-06,C0341,New,West,Mobile App,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1564,2023-08-18,C0109,Returning,East,Online,P010,Electronics Item 10,Electronics,2,90.72,0.05,181.44
+ORD-1565,2023-08-06,C0407,Returning,East,Online,P041,Beauty Item 1,Beauty,1,56.35,0.05,56.35
+ORD-1566,2023-08-09,C0744,New,West,In-Store,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1567,2023-08-04,C0452,VIP,East,Online,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1568,2023-08-01,C0764,Returning,East,Online,P044,Beauty Item 4,Beauty,4,30.26,0,121.04
+ORD-1569,2023-08-18,C0180,Returning,North,In-Store,P023,Home & Garden Item 3,Home & Garden,1,93.35,0.05,93.35
+ORD-1570,2023-08-13,C0727,Returning,London,In-Store,P010,Electronics Item 10,Electronics,3,85.94,0.1,257.82
+ORD-1571,2023-08-19,C0398,Returning,East,Mobile App,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1572,2023-08-23,C0633,Returning,South,In-Store,P018,Clothing Item 8,Clothing,3,69.18,0.1,207.54
+ORD-1573,2023-08-15,C0181,New,East,Online,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-1574,2023-08-07,C0506,New,North,Online,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1575,2023-08-17,C0499,VIP,London,Online,P017,Clothing Item 7,Clothing,2,38.15,0,76.3
+ORD-1576,2023-08-10,C0779,New,South,In-Store,P029,Home & Garden Item 9,Home & Garden,2,193.43,0.1,386.86
+ORD-1577,2023-08-12,C0661,VIP,London,Online,P031,Sports Item 1,Sports,1,135.09,0.1,135.09
+ORD-1578,2023-08-15,C0751,Returning,North,Mobile App,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1579,2023-08-19,C0552,VIP,East,In-Store,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-1580,2023-08-10,C0239,Returning,East,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1581,2023-08-12,C0540,New,South,In-Store,P045,Beauty Item 5,Beauty,3,14.03,0.1,42.09
+ORD-1582,2023-08-26,C0547,VIP,South,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-1583,2023-08-13,C0345,Returning,South,In-Store,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1584,2023-08-17,C0375,Returning,London,Mobile App,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-1585,2023-08-14,C0378,Returning,South,Online,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-1586,2023-08-23,C0204,New,London,Online,P002,Electronics Item 2,Electronics,1,79.06,0.15,79.06
+ORD-1587,2023-08-10,C0530,New,South,In-Store,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1588,2023-08-10,C0249,VIP,London,In-Store,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-1589,2023-08-02,C0490,VIP,South,Online,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1590,2023-08-27,C0134,Returning,North,Mobile App,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-1591,2023-08-07,C0430,VIP,East,In-Store,P034,Sports Item 4,Sports,2,175.83,0,351.66
+ORD-1592,2023-08-06,C0303,Returning,London,Online,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-1593,2023-08-12,C0115,Returning,London,Mobile App,P014,Clothing Item 4,Clothing,4,35.88,0,143.52
+ORD-1594,2023-08-06,C0586,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-1595,2023-08-23,C0446,Returning,West,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1596,2023-08-25,C0599,New,London,Online,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1597,2023-08-08,C0486,New,South,In-Store,P042,Beauty Item 2,Beauty,2,11.89,0.1,23.78
+ORD-1598,2023-08-12,C0601,New,London,Online,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1599,2023-08-07,C0667,VIP,West,In-Store,P021,Home & Garden Item 1,Home & Garden,2,184.81,0.1,369.62
+ORD-1600,2023-08-06,C0753,Returning,North,Online,P019,Clothing Item 9,Clothing,2,99.99,0,199.98
+ORD-1601,2023-09-01,C0651,Returning,London,Online,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-1602,2023-09-27,C0429,Returning,East,In-Store,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-1603,2023-09-04,C0597,New,North,In-Store,P003,Electronics Item 3,Electronics,3,200.72,0.1,602.16
+ORD-1604,2023-09-07,C0475,New,North,In-Store,P025,Home & Garden Item 5,Home & Garden,2,228.15,0.05,456.3
+ORD-1605,2023-09-08,C0579,VIP,London,Online,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-1606,2023-09-26,C0159,Returning,London,Online,P048,Beauty Item 8,Beauty,3,29.46,0,88.38
+ORD-1607,2023-09-27,C0199,VIP,London,In-Store,P047,Beauty Item 7,Beauty,1,15.36,0.1,15.36
+ORD-1608,2023-09-04,C0671,VIP,London,In-Store,P013,Clothing Item 3,Clothing,1,16.9,0.05,16.9
+ORD-1609,2023-09-24,C0206,Returning,West,In-Store,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1610,2023-09-06,C0460,Returning,London,In-Store,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-1611,2023-09-11,C0431,VIP,West,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-1612,2023-09-20,C0558,VIP,South,In-Store,P025,Home & Garden Item 5,Home & Garden,2,216.14,0.1,432.28
+ORD-1613,2023-09-13,C0409,VIP,North,Online,P019,Clothing Item 9,Clothing,2,99.99,0,199.98
+ORD-1614,2023-09-01,C0382,Returning,South,Online,P021,Home & Garden Item 1,Home & Garden,1,184.81,0.1,184.81
+ORD-1615,2023-09-18,C0475,New,West,In-Store,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-1616,2023-09-19,C0179,VIP,South,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1617,2023-09-24,C0709,VIP,South,In-Store,P032,Sports Item 2,Sports,2,131.2,0.05,262.4
+ORD-1618,2023-09-21,C0544,Returning,South,In-Store,P037,Sports Item 7,Sports,1,138.2,0.1,138.2
+ORD-1619,2023-09-14,C0111,Returning,London,Online,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-1620,2023-09-21,C0434,Returning,London,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1621,2023-09-17,C0709,Returning,London,Online,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1622,2023-09-19,C0587,Returning,West,Online,P019,Clothing Item 9,Clothing,2,99.99,0,199.98
+ORD-1623,2023-09-19,C0238,New,London,In-Store,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-1624,2023-09-16,C0348,Returning,West,In-Store,P042,Beauty Item 2,Beauty,2,11.89,0.1,23.78
+ORD-1625,2023-09-03,C0533,Returning,South,Online,P044,Beauty Item 4,Beauty,3,30.26,0,90.78
+ORD-1626,2023-09-12,C0458,New,East,Online,P039,Sports Item 9,Sports,2,150.63,0.05,301.26
+ORD-1627,2023-09-20,C0482,New,London,In-Store,P040,Sports Item 10,Sports,1,103.04,0.1,103.04
+ORD-1628,2023-09-05,C0251,Returning,London,Mobile App,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-1629,2023-09-28,C0123,Returning,London,Online,P022,Home & Garden Item 2,Home & Garden,2,180.57,0,361.14
+ORD-1630,2023-09-11,C0244,Returning,South,In-Store,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-1631,2023-09-23,C0161,New,London,Online,P038,Sports Item 8,Sports,3,120.87,0,362.61
+ORD-1632,2023-09-10,C0377,Returning,South,In-Store,P018,Clothing Item 8,Clothing,1,73.03,0.05,73.03
+ORD-1633,2023-09-22,C0489,New,London,In-Store,P007,Electronics Item 7,Electronics,1,489.54,0.1,489.54
+ORD-1634,2023-09-17,C0303,New,London,Online,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-1635,2023-09-17,C0502,Returning,London,In-Store,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-1636,2023-09-24,C0613,VIP,North,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1637,2023-09-09,C0386,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,3,216.14,0.1,648.42
+ORD-1638,2023-09-08,C0794,Returning,North,Mobile App,P043,Beauty Item 3,Beauty,1,24.65,0.05,24.65
+ORD-1639,2023-09-20,C0437,VIP,London,In-Store,P027,Home & Garden Item 7,Home & Garden,1,37.2,0.1,37.2
+ORD-1640,2023-09-15,C0241,New,West,Online,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-1641,2023-09-10,C0771,Returning,London,Mobile App,P009,Electronics Item 9,Electronics,1,269.46,0.1,269.46
+ORD-1642,2023-09-19,C0249,New,London,Online,P036,Sports Item 6,Sports,1,105.04,0.05,105.04
+ORD-1643,2023-09-24,C0752,Returning,North,Online,P027,Home & Garden Item 7,Home & Garden,4,41.33,0,165.32
+ORD-1644,2023-09-24,C0720,Returning,South,In-Store,P007,Electronics Item 7,Electronics,1,489.54,0.1,489.54
+ORD-1645,2023-09-19,C0614,Returning,London,In-Store,P015,Clothing Item 5,Clothing,2,79.08,0.05,158.16
+ORD-1646,2023-09-28,C0331,New,London,In-Store,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1647,2023-09-02,C0307,Returning,East,Mobile App,P018,Clothing Item 8,Clothing,4,76.87,0,307.48
+ORD-1648,2023-09-25,C0568,Returning,South,Online,P029,Home & Garden Item 9,Home & Garden,3,214.92,0,644.76
+ORD-1649,2023-09-08,C0685,Returning,East,In-Store,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-1650,2023-09-20,C0143,VIP,West,In-Store,P046,Beauty Item 6,Beauty,2,26.3,0,52.6
+ORD-1651,2023-09-08,C0150,Returning,West,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-1652,2023-09-07,C0401,New,South,Online,P020,Clothing Item 10,Clothing,2,15.68,0,31.36
+ORD-1653,2023-09-20,C0284,Returning,London,In-Store,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-1654,2023-09-25,C0283,Returning,West,Mobile App,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1655,2023-09-15,C0267,Returning,West,In-Store,P013,Clothing Item 3,Clothing,3,17.79,0,53.37
+ORD-1656,2023-09-23,C0493,Returning,London,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-1657,2023-09-24,C0679,VIP,London,In-Store,P011,Clothing Item 1,Clothing,1,36.06,0.05,36.06
+ORD-1658,2023-09-28,C0416,Returning,London,Online,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-1659,2023-09-24,C0103,VIP,London,Online,P041,Beauty Item 1,Beauty,1,53.39,0.1,53.39
+ORD-1660,2023-09-20,C0605,New,London,Online,P032,Sports Item 2,Sports,3,138.11,0,414.33
+ORD-1661,2023-10-08,C0660,New,South,In-Store,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-1662,2023-10-09,C0133,New,London,In-Store,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-1663,2023-10-22,C0788,New,West,In-Store,P022,Home & Garden Item 2,Home & Garden,3,180.57,0,541.71
+ORD-1664,2023-10-10,C0468,Returning,London,In-Store,P039,Sports Item 9,Sports,2,142.7,0.1,285.4
+ORD-1665,2023-10-02,C0663,Returning,North,Online,P024,Home & Garden Item 4,Home & Garden,3,50.18,0.1,150.54
+ORD-1666,2023-10-03,C0314,Returning,South,Online,P045,Beauty Item 5,Beauty,3,15.59,0,46.77
+ORD-1667,2023-10-23,C0595,VIP,South,Online,P037,Sports Item 7,Sports,2,145.88,0.05,291.76
+ORD-1668,2023-10-24,C0638,Returning,London,Mobile App,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-1669,2023-10-19,C0609,Returning,London,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1670,2023-10-16,C0124,New,London,Mobile App,P015,Clothing Item 5,Clothing,2,70.75,0.15,141.5
+ORD-1671,2023-10-15,C0441,Returning,London,Online,P014,Clothing Item 4,Clothing,2,30.5,0.15,61.0
+ORD-1672,2023-10-12,C0407,New,West,In-Store,P001,Electronics Item 1,Electronics,2,391.88,0.05,783.76
+ORD-1673,2023-10-17,C0129,Returning,West,In-Store,P008,Electronics Item 8,Electronics,2,118.95,0.05,237.9
+ORD-1674,2023-10-27,C0136,Returning,North,Online,P022,Home & Garden Item 2,Home & Garden,3,180.57,0,541.71
+ORD-1675,2023-10-21,C0523,Returning,North,Online,P030,Home & Garden Item 10,Home & Garden,3,158.86,0,476.58
+ORD-1676,2023-10-24,C0439,New,North,In-Store,P037,Sports Item 7,Sports,2,145.88,0.05,291.76
+ORD-1677,2023-10-26,C0741,VIP,London,In-Store,P005,Electronics Item 5,Electronics,4,462.97,0,1851.88
+ORD-1678,2023-10-18,C0422,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1679,2023-10-23,C0409,VIP,North,Online,P032,Sports Item 2,Sports,3,138.11,0,414.33
+ORD-1680,2023-10-07,C0554,VIP,West,Online,P024,Home & Garden Item 4,Home & Garden,2,52.97,0.05,105.94
+ORD-1681,2023-10-17,C0417,VIP,North,In-Store,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1682,2023-10-25,C0137,New,South,In-Store,P007,Electronics Item 7,Electronics,2,489.54,0.1,979.08
+ORD-1683,2023-10-15,C0708,Returning,East,Mobile App,P008,Electronics Item 8,Electronics,1,112.69,0.1,112.69
+ORD-1684,2023-10-28,C0419,New,North,In-Store,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-1685,2023-10-21,C0787,Returning,London,Online,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-1686,2023-10-04,C0311,Returning,South,Online,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-1687,2023-10-18,C0275,Returning,East,Online,P010,Electronics Item 10,Electronics,3,85.94,0.1,257.82
+ORD-1688,2023-10-03,C0791,Returning,South,Mobile App,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1689,2023-10-02,C0744,VIP,North,Online,P028,Home & Garden Item 8,Home & Garden,1,40.13,0.05,40.13
+ORD-1690,2023-10-27,C0786,Returning,London,Online,P023,Home & Garden Item 3,Home & Garden,1,88.43,0.1,88.43
+ORD-1691,2023-10-26,C0579,New,West,Mobile App,P049,Beauty Item 9,Beauty,2,54.5,0,109.0
+ORD-1692,2023-10-04,C0731,New,East,In-Store,P046,Beauty Item 6,Beauty,2,23.67,0.1,47.34
+ORD-1693,2023-10-09,C0432,VIP,London,Online,P045,Beauty Item 5,Beauty,3,15.59,0,46.77
+ORD-1694,2023-10-15,C0456,New,West,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1695,2023-10-20,C0409,Returning,West,In-Store,P026,Home & Garden Item 6,Home & Garden,2,92.55,0.05,185.1
+ORD-1696,2023-10-18,C0448,Returning,East,In-Store,P016,Clothing Item 6,Clothing,2,65.0,0.1,130.0
+ORD-1697,2023-10-07,C0785,New,London,In-Store,P028,Home & Garden Item 8,Home & Garden,2,40.13,0.05,80.26
+ORD-1698,2023-10-03,C0555,New,London,In-Store,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1699,2023-10-06,C0488,Returning,South,Online,P039,Sports Item 9,Sports,1,142.7,0.1,142.7
+ORD-1700,2023-10-11,C0100,Returning,West,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1701,2023-10-25,C0310,Returning,North,Online,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-1702,2023-10-22,C0452,Returning,London,Online,P044,Beauty Item 4,Beauty,1,27.23,0.1,27.23
+ORD-1703,2023-10-03,C0662,Returning,West,In-Store,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1704,2023-10-02,C0704,Returning,North,In-Store,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1705,2023-10-13,C0292,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,1,92.55,0.05,92.55
+ORD-1706,2023-10-18,C0237,Returning,East,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,35.13,0.15,35.13
+ORD-1707,2023-10-01,C0239,VIP,North,Online,P047,Beauty Item 7,Beauty,3,16.22,0.05,48.66
+ORD-1708,2023-10-03,C0565,Returning,North,In-Store,P030,Home & Garden Item 10,Home & Garden,3,142.97,0.1,428.91
+ORD-1709,2023-10-17,C0342,Returning,East,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1710,2023-10-23,C0594,New,West,Online,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-1711,2023-10-23,C0386,VIP,East,In-Store,P045,Beauty Item 5,Beauty,1,14.81,0.05,14.81
+ORD-1712,2023-10-15,C0179,VIP,West,In-Store,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-1713,2023-10-22,C0564,New,London,In-Store,P020,Clothing Item 10,Clothing,2,14.11,0.1,28.22
+ORD-1714,2023-10-17,C0136,New,London,In-Store,P022,Home & Garden Item 2,Home & Garden,1,153.48,0.15,153.48
+ORD-1715,2023-10-23,C0686,Returning,London,In-Store,P047,Beauty Item 7,Beauty,2,16.22,0.05,32.44
+ORD-1716,2023-10-02,C0617,New,London,Online,P048,Beauty Item 8,Beauty,2,29.46,0,58.92
+ORD-1717,2023-10-03,C0214,New,London,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-1718,2023-10-20,C0341,Returning,North,In-Store,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-1719,2023-10-16,C0257,VIP,South,In-Store,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1720,2023-10-27,C0271,Returning,West,Mobile App,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-1721,2023-10-07,C0508,New,West,In-Store,P004,Electronics Item 4,Electronics,2,186.27,0.05,372.54
+ORD-1722,2023-10-16,C0368,Returning,South,In-Store,P049,Beauty Item 9,Beauty,3,51.77,0.05,155.31
+ORD-1723,2023-10-05,C0642,Returning,West,Online,P019,Clothing Item 9,Clothing,3,99.99,0,299.97
+ORD-1724,2023-10-22,C0767,Returning,London,Online,P035,Sports Item 5,Sports,2,71.12,0.15,142.24
+ORD-1725,2023-10-28,C0791,Returning,South,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1726,2023-10-24,C0660,New,South,In-Store,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-1727,2023-10-01,C0390,Returning,London,In-Store,P001,Electronics Item 1,Electronics,1,391.88,0.05,391.88
+ORD-1728,2023-10-09,C0322,VIP,South,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1729,2023-10-20,C0763,Returning,London,In-Store,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-1730,2023-10-19,C0177,Returning,London,Online,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-1731,2023-10-21,C0431,Returning,East,Mobile App,P050,Beauty Item 10,Beauty,1,31.99,0.1,31.99
+ORD-1732,2023-10-09,C0364,VIP,North,Online,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1733,2023-10-27,C0760,Returning,South,Online,P032,Sports Item 2,Sports,4,138.11,0,552.44
+ORD-1734,2023-10-16,C0205,Returning,North,In-Store,P028,Home & Garden Item 8,Home & Garden,1,38.02,0.1,38.02
+ORD-1735,2023-10-02,C0100,Returning,North,In-Store,P017,Clothing Item 7,Clothing,2,38.15,0,76.3
+ORD-1736,2023-10-02,C0602,New,London,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-1737,2023-10-16,C0593,Returning,East,In-Store,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-1738,2023-10-04,C0762,New,West,Mobile App,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1739,2023-10-03,C0763,Returning,East,Mobile App,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-1740,2023-11-13,C0186,Returning,London,Online,P025,Home & Garden Item 5,Home & Garden,3,228.15,0.05,684.45
+ORD-1741,2023-11-21,C0600,Returning,East,Online,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-1742,2023-11-13,C0116,VIP,North,In-Store,P020,Clothing Item 10,Clothing,1,13.33,0.15,13.33
+ORD-1743,2023-11-02,C0783,VIP,South,Online,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1744,2023-11-17,C0244,New,East,In-Store,P035,Sports Item 5,Sports,1,75.3,0.1,75.3
+ORD-1745,2023-11-16,C0151,New,London,In-Store,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-1746,2023-11-10,C0208,VIP,London,Online,P040,Sports Item 10,Sports,1,114.49,0,114.49
+ORD-1747,2023-11-04,C0794,VIP,West,In-Store,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-1748,2023-11-13,C0318,VIP,South,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-1749,2023-11-25,C0478,Returning,North,Online,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1750,2023-11-18,C0727,VIP,North,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1751,2023-11-13,C0767,VIP,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1752,2023-11-19,C0377,New,London,Online,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1753,2023-11-17,C0611,New,East,Online,P012,Clothing Item 2,Clothing,2,68.06,0,136.12
+ORD-1754,2023-11-20,C0642,New,London,In-Store,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1755,2023-11-04,C0313,Returning,London,Mobile App,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1756,2023-11-09,C0280,Returning,North,Online,P010,Electronics Item 10,Electronics,2,81.17,0.15,162.34
+ORD-1757,2023-11-06,C0731,New,London,Online,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1758,2023-11-26,C0596,Returning,London,In-Store,P007,Electronics Item 7,Electronics,2,489.54,0.1,979.08
+ORD-1759,2023-11-17,C0793,Returning,North,Mobile App,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-1760,2023-11-11,C0484,VIP,South,Online,P015,Clothing Item 5,Clothing,1,79.08,0.05,79.08
+ORD-1761,2023-11-08,C0496,Returning,North,In-Store,P004,Electronics Item 4,Electronics,3,176.46,0.1,529.38
+ORD-1762,2023-11-12,C0682,New,North,In-Store,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-1763,2023-11-02,C0402,Returning,South,Online,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-1764,2023-11-20,C0521,New,North,In-Store,P040,Sports Item 10,Sports,3,108.77,0.05,326.31
+ORD-1765,2023-11-28,C0538,New,West,Mobile App,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-1766,2023-11-24,C0252,Returning,London,Online,P028,Home & Garden Item 8,Home & Garden,2,38.02,0.1,76.04
+ORD-1767,2023-11-19,C0134,Returning,London,Online,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1768,2023-11-14,C0112,Returning,West,In-Store,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-1769,2023-11-23,C0116,VIP,London,Mobile App,P009,Electronics Item 9,Electronics,1,299.4,0,299.4
+ORD-1770,2023-11-16,C0565,New,London,Online,P030,Home & Garden Item 10,Home & Garden,3,150.92,0.05,452.76
+ORD-1771,2023-11-15,C0748,Returning,London,Mobile App,P026,Home & Garden Item 6,Home & Garden,1,87.68,0.1,87.68
+ORD-1772,2023-11-01,C0376,Returning,London,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-1773,2023-11-23,C0156,Returning,London,In-Store,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-1774,2023-11-17,C0279,Returning,London,In-Store,P004,Electronics Item 4,Electronics,1,186.27,0.05,186.27
+ORD-1775,2023-11-21,C0652,Returning,West,Online,P046,Beauty Item 6,Beauty,2,26.3,0,52.6
+ORD-1776,2023-11-04,C0330,Returning,London,In-Store,P049,Beauty Item 9,Beauty,2,46.32,0.15,92.64
+ORD-1777,2023-11-11,C0563,Returning,East,Online,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1778,2023-11-16,C0735,New,West,In-Store,P031,Sports Item 1,Sports,2,142.59,0.05,285.18
+ORD-1779,2023-11-12,C0500,New,London,Mobile App,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-1780,2023-11-06,C0254,New,South,Mobile App,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1781,2023-11-28,C0235,Returning,South,Mobile App,P002,Electronics Item 2,Electronics,1,79.06,0.15,79.06
+ORD-1782,2023-11-16,C0337,New,East,Online,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-1783,2023-11-27,C0781,Returning,London,In-Store,P027,Home & Garden Item 7,Home & Garden,2,39.26,0.05,78.52
+ORD-1784,2023-11-23,C0366,New,West,In-Store,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-1785,2023-11-08,C0270,New,West,Mobile App,P050,Beauty Item 10,Beauty,3,35.54,0,106.62
+ORD-1786,2023-11-20,C0257,VIP,London,In-Store,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-1787,2023-11-06,C0310,Returning,South,Online,P021,Home & Garden Item 1,Home & Garden,2,205.34,0,410.68
+ORD-1788,2023-11-18,C0224,Returning,London,In-Store,P023,Home & Garden Item 3,Home & Garden,1,88.43,0.1,88.43
+ORD-1789,2023-11-01,C0659,VIP,East,In-Store,P010,Electronics Item 10,Electronics,3,85.94,0.1,257.82
+ORD-1790,2023-11-17,C0782,VIP,South,In-Store,P031,Sports Item 1,Sports,3,127.58,0.15,382.74
+ORD-1791,2023-11-05,C0794,New,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,214.92,0,214.92
+ORD-1792,2023-11-18,C0156,New,North,Online,P040,Sports Item 10,Sports,3,114.49,0,343.47
+ORD-1793,2023-11-20,C0556,New,London,In-Store,P015,Clothing Item 5,Clothing,2,79.08,0.05,158.16
+ORD-1794,2023-11-22,C0623,Returning,London,Online,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1795,2023-11-02,C0112,Returning,London,Online,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-1796,2023-11-10,C0554,Returning,East,Online,P029,Home & Garden Item 9,Home & Garden,3,214.92,0,644.76
+ORD-1797,2023-11-24,C0524,Returning,London,In-Store,P019,Clothing Item 9,Clothing,1,89.99,0.1,89.99
+ORD-1798,2023-11-05,C0167,VIP,London,In-Store,P010,Electronics Item 10,Electronics,1,85.94,0.1,85.94
+ORD-1799,2023-11-19,C0573,New,London,Online,P027,Home & Garden Item 7,Home & Garden,2,41.33,0,82.66
+ORD-1800,2023-11-23,C0143,Returning,West,Mobile App,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-1801,2023-11-27,C0257,Returning,London,In-Store,P020,Clothing Item 10,Clothing,1,14.9,0.05,14.9
+ORD-1802,2023-11-09,C0603,Returning,South,In-Store,P041,Beauty Item 1,Beauty,1,53.39,0.1,53.39
+ORD-1803,2023-11-23,C0470,New,London,Online,P049,Beauty Item 9,Beauty,1,46.32,0.15,46.32
+ORD-1804,2023-11-19,C0222,Returning,West,Online,P017,Clothing Item 7,Clothing,2,38.15,0,76.3
+ORD-1805,2023-11-12,C0238,VIP,West,In-Store,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-1806,2023-11-12,C0398,New,North,Online,P027,Home & Garden Item 7,Home & Garden,2,35.13,0.15,70.26
+ORD-1807,2023-11-17,C0271,New,London,Online,P013,Clothing Item 3,Clothing,2,17.79,0,35.58
+ORD-1808,2023-11-18,C0471,Returning,South,Online,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-1809,2023-11-04,C0596,Returning,West,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-1810,2023-11-14,C0672,VIP,East,Mobile App,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-1811,2023-11-20,C0527,VIP,London,Mobile App,P035,Sports Item 5,Sports,2,79.49,0.05,158.98
+ORD-1812,2023-11-15,C0471,Returning,London,Online,P009,Electronics Item 9,Electronics,3,299.4,0,898.2
+ORD-1813,2023-11-05,C0411,New,London,Mobile App,P039,Sports Item 9,Sports,1,134.78,0.15,134.78
+ORD-1814,2023-11-01,C0228,New,London,Online,P009,Electronics Item 9,Electronics,3,299.4,0,898.2
+ORD-1815,2023-11-07,C0595,New,North,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-1816,2023-11-25,C0221,New,East,Online,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-1817,2023-11-09,C0310,VIP,North,Online,P001,Electronics Item 1,Electronics,2,391.88,0.05,783.76
+ORD-1818,2023-11-19,C0384,Returning,London,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-1819,2023-11-19,C0169,Returning,East,Online,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-1820,2023-11-04,C0650,VIP,London,In-Store,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-1821,2023-11-01,C0703,Returning,London,Online,P014,Clothing Item 4,Clothing,3,32.29,0.1,96.87
+ORD-1822,2023-11-06,C0626,Returning,East,Mobile App,P012,Clothing Item 2,Clothing,3,57.85,0.15,173.55
+ORD-1823,2023-11-08,C0395,Returning,East,In-Store,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-1824,2023-11-18,C0419,Returning,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1825,2023-11-22,C0171,Returning,London,Online,P036,Sports Item 6,Sports,1,93.98,0.15,93.98
+ORD-1826,2023-11-27,C0207,Returning,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,47.4,0.15,47.4
+ORD-1827,2023-11-13,C0272,VIP,East,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1828,2023-11-03,C0534,New,East,Online,P013,Clothing Item 3,Clothing,2,15.12,0.15,30.24
+ORD-1829,2023-11-24,C0509,Returning,West,In-Store,P050,Beauty Item 10,Beauty,2,33.76,0.05,67.52
+ORD-1830,2023-11-12,C0225,Returning,East,In-Store,P026,Home & Garden Item 6,Home & Garden,4,97.42,0,389.68
+ORD-1831,2023-11-09,C0610,VIP,West,Online,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-1832,2023-11-22,C0198,Returning,North,Online,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-1833,2023-11-25,C0616,Returning,North,In-Store,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-1834,2023-11-09,C0221,Returning,West,In-Store,P035,Sports Item 5,Sports,1,71.12,0.15,71.12
+ORD-1835,2023-11-13,C0410,Returning,East,Mobile App,P029,Home & Garden Item 9,Home & Garden,1,214.92,0,214.92
+ORD-1836,2023-11-23,C0791,New,North,Online,P020,Clothing Item 10,Clothing,2,15.68,0,31.36
+ORD-1837,2023-11-16,C0369,New,London,In-Store,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-1838,2023-11-16,C0128,Returning,West,Online,P044,Beauty Item 4,Beauty,1,25.72,0.15,25.72
+ORD-1839,2023-11-19,C0489,Returning,North,In-Store,P023,Home & Garden Item 3,Home & Garden,2,93.35,0.05,186.7
+ORD-1840,2023-11-04,C0763,New,East,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-1841,2023-11-10,C0651,New,West,Mobile App,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1842,2023-11-11,C0702,Returning,North,In-Store,P028,Home & Garden Item 8,Home & Garden,2,38.02,0.1,76.04
+ORD-1843,2023-11-01,C0791,Returning,London,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-1844,2023-11-07,C0306,VIP,South,In-Store,P049,Beauty Item 9,Beauty,2,54.5,0,109.0
+ORD-1845,2023-11-16,C0148,New,London,Mobile App,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1846,2023-11-10,C0692,Returning,London,Online,P015,Clothing Item 5,Clothing,2,70.75,0.15,141.5
+ORD-1847,2023-11-04,C0178,New,West,Online,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-1848,2023-11-21,C0739,Returning,London,In-Store,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-1849,2023-12-17,C0611,New,East,In-Store,P012,Clothing Item 2,Clothing,3,64.66,0.05,193.98
+ORD-1850,2023-12-07,C0544,VIP,London,In-Store,P030,Home & Garden Item 10,Home & Garden,1,142.97,0.1,142.97
+ORD-1851,2023-12-19,C0407,New,London,Online,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-1852,2023-12-28,C0393,New,East,Online,P005,Electronics Item 5,Electronics,2,416.67,0.1,833.34
+ORD-1853,2023-12-21,C0417,New,North,In-Store,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-1854,2023-12-15,C0239,New,West,Mobile App,P028,Home & Garden Item 8,Home & Garden,2,42.24,0,84.48
+ORD-1855,2023-12-01,C0120,Returning,South,In-Store,P043,Beauty Item 3,Beauty,2,24.65,0.05,49.3
+ORD-1856,2023-12-02,C0472,VIP,London,Online,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-1857,2023-12-22,C0612,Returning,London,Online,P047,Beauty Item 7,Beauty,3,17.07,0,51.21
+ORD-1858,2023-12-04,C0225,New,West,In-Store,P050,Beauty Item 10,Beauty,3,31.99,0.1,95.97
+ORD-1859,2023-12-25,C0533,Returning,London,Online,P038,Sports Item 8,Sports,2,108.78,0.1,217.56
+ORD-1860,2023-12-07,C0602,Returning,North,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-1861,2023-12-18,C0384,New,East,Mobile App,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-1862,2023-12-26,C0720,Returning,London,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-1863,2023-12-02,C0416,Returning,London,In-Store,P004,Electronics Item 4,Electronics,2,186.27,0.05,372.54
+ORD-1864,2023-12-21,C0497,VIP,London,Online,P044,Beauty Item 4,Beauty,1,27.23,0.1,27.23
+ORD-1865,2023-12-01,C0404,Returning,London,Online,P017,Clothing Item 7,Clothing,1,34.34,0.1,34.34
+ORD-1866,2023-12-07,C0516,Returning,London,Online,P029,Home & Garden Item 9,Home & Garden,2,193.43,0.1,386.86
+ORD-1867,2023-12-26,C0440,Returning,North,Mobile App,P050,Beauty Item 10,Beauty,3,35.54,0,106.62
+ORD-1868,2023-12-23,C0460,Returning,East,Mobile App,P007,Electronics Item 7,Electronics,2,516.73,0.05,1033.46
+ORD-1869,2023-12-14,C0288,Returning,London,In-Store,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-1870,2023-12-21,C0261,New,East,In-Store,P001,Electronics Item 1,Electronics,1,391.88,0.05,391.88
+ORD-1871,2023-12-08,C0427,Returning,West,Mobile App,P042,Beauty Item 2,Beauty,2,11.89,0.1,23.78
+ORD-1872,2023-12-15,C0186,New,East,In-Store,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-1873,2023-12-14,C0123,New,East,Online,P025,Home & Garden Item 5,Home & Garden,3,216.14,0.1,648.42
+ORD-1874,2023-12-18,C0510,New,London,In-Store,P006,Electronics Item 6,Electronics,4,410.29,0.05,1641.16
+ORD-1875,2023-12-20,C0114,Returning,East,Online,P006,Electronics Item 6,Electronics,4,431.88,0,1727.52
+ORD-1876,2023-12-23,C0372,New,West,In-Store,P030,Home & Garden Item 10,Home & Garden,2,158.86,0,317.72
+ORD-1877,2023-12-10,C0389,VIP,London,Online,P028,Home & Garden Item 8,Home & Garden,3,40.13,0.05,120.39
+ORD-1878,2023-12-24,C0341,VIP,London,Online,P027,Home & Garden Item 7,Home & Garden,2,41.33,0,82.66
+ORD-1879,2023-12-20,C0236,New,East,Online,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-1880,2023-12-28,C0174,Returning,South,In-Store,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-1881,2023-12-04,C0786,Returning,West,Online,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-1882,2023-12-26,C0787,VIP,West,In-Store,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1883,2023-12-12,C0447,Returning,North,Mobile App,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-1884,2023-12-15,C0230,Returning,North,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-1885,2023-12-16,C0370,New,London,In-Store,P048,Beauty Item 8,Beauty,1,26.51,0.1,26.51
+ORD-1886,2023-12-17,C0669,VIP,South,Mobile App,P021,Home & Garden Item 1,Home & Garden,2,205.34,0,410.68
+ORD-1887,2023-12-28,C0366,New,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,214.92,0,214.92
+ORD-1888,2023-12-06,C0596,Returning,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-1889,2023-12-15,C0272,New,West,In-Store,P010,Electronics Item 10,Electronics,1,85.94,0.1,85.94
+ORD-1890,2023-12-24,C0638,VIP,West,Online,P043,Beauty Item 3,Beauty,2,25.95,0,51.9
+ORD-1891,2023-12-25,C0436,New,West,Online,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1892,2023-12-01,C0431,VIP,South,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-1893,2023-12-05,C0105,Returning,North,In-Store,P046,Beauty Item 6,Beauty,2,23.67,0.1,47.34
+ORD-1894,2023-12-11,C0682,VIP,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-1895,2023-12-05,C0660,Returning,South,Online,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-1896,2023-12-20,C0121,Returning,East,Online,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-1897,2023-12-28,C0223,Returning,South,Online,P026,Home & Garden Item 6,Home & Garden,1,92.55,0.05,92.55
+ORD-1898,2023-12-10,C0198,Returning,West,Online,P020,Clothing Item 10,Clothing,3,14.9,0.05,44.7
+ORD-1899,2023-12-27,C0533,Returning,East,Online,P029,Home & Garden Item 9,Home & Garden,3,214.92,0,644.76
+ORD-1900,2023-12-03,C0574,Returning,London,In-Store,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-1901,2023-12-22,C0579,New,South,In-Store,P010,Electronics Item 10,Electronics,3,90.72,0.05,272.16
+ORD-1902,2023-12-14,C0635,VIP,North,In-Store,P020,Clothing Item 10,Clothing,1,14.11,0.1,14.11
+ORD-1903,2023-12-14,C0522,Returning,South,Online,P005,Electronics Item 5,Electronics,3,462.97,0,1388.91
+ORD-1904,2023-12-04,C0777,New,East,In-Store,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-1905,2023-12-15,C0421,Returning,North,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1906,2023-12-19,C0291,VIP,London,In-Store,P029,Home & Garden Item 9,Home & Garden,2,193.43,0.1,386.86
+ORD-1907,2023-12-07,C0504,New,South,In-Store,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-1908,2023-12-04,C0598,Returning,North,In-Store,P030,Home & Garden Item 10,Home & Garden,2,142.97,0.1,285.94
+ORD-1909,2023-12-10,C0409,Returning,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,2,47.4,0.15,94.8
+ORD-1910,2023-12-03,C0127,New,North,Online,P008,Electronics Item 8,Electronics,2,118.95,0.05,237.9
+ORD-1911,2023-12-07,C0295,Returning,West,Online,P016,Clothing Item 6,Clothing,1,68.61,0.05,68.61
+ORD-1912,2023-12-03,C0555,Returning,South,In-Store,P031,Sports Item 1,Sports,1,135.09,0.1,135.09
+ORD-1913,2023-12-16,C0501,VIP,East,Mobile App,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-1914,2023-12-02,C0692,Returning,South,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-1915,2023-12-20,C0726,Returning,London,Mobile App,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1916,2023-12-22,C0423,Returning,London,Mobile App,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-1917,2023-12-18,C0761,Returning,North,Mobile App,P027,Home & Garden Item 7,Home & Garden,3,41.33,0,123.99
+ORD-1918,2023-12-12,C0337,Returning,East,Online,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-1919,2023-12-17,C0579,Returning,South,Mobile App,P022,Home & Garden Item 2,Home & Garden,3,162.51,0.1,487.53
+ORD-1920,2023-12-05,C0583,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,4,216.14,0.1,864.56
+ORD-1921,2023-12-26,C0232,Returning,London,Online,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-1922,2023-12-06,C0670,New,South,In-Store,P007,Electronics Item 7,Electronics,2,489.54,0.1,979.08
+ORD-1923,2023-12-02,C0615,VIP,London,Online,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-1924,2023-12-02,C0364,New,London,Online,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-1925,2023-12-11,C0627,Returning,London,In-Store,P050,Beauty Item 10,Beauty,3,35.54,0,106.62
+ORD-1926,2023-12-20,C0725,VIP,London,In-Store,P029,Home & Garden Item 9,Home & Garden,2,182.68,0.15,365.36
+ORD-1927,2023-12-20,C0310,Returning,London,Mobile App,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-1928,2023-12-12,C0257,VIP,North,Online,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-1929,2023-12-21,C0351,Returning,East,In-Store,P008,Electronics Item 8,Electronics,3,125.21,0,375.63
+ORD-1930,2023-12-27,C0524,Returning,London,Online,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-1931,2023-12-12,C0539,New,London,Online,P049,Beauty Item 9,Beauty,2,54.5,0,109.0
+ORD-1932,2023-12-14,C0249,New,London,Mobile App,P034,Sports Item 4,Sports,2,175.83,0,351.66
+ORD-1933,2023-12-25,C0162,New,North,In-Store,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-1934,2023-12-13,C0776,VIP,London,In-Store,P042,Beauty Item 2,Beauty,1,11.89,0.1,11.89
+ORD-1935,2023-12-17,C0421,Returning,London,Online,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-1936,2023-12-12,C0759,Returning,North,Online,P034,Sports Item 4,Sports,2,175.83,0,351.66
+ORD-1937,2023-12-07,C0514,Returning,London,In-Store,P040,Sports Item 10,Sports,2,103.04,0.1,206.08
+ORD-1938,2023-12-25,C0229,Returning,South,Online,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-1939,2023-12-17,C0750,Returning,London,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-1940,2023-12-06,C0532,Returning,North,Mobile App,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-1941,2023-12-17,C0766,New,North,Online,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-1942,2023-12-04,C0679,VIP,East,In-Store,P001,Electronics Item 1,Electronics,1,350.62,0.15,350.62
+ORD-1943,2023-12-23,C0686,Returning,London,In-Store,P035,Sports Item 5,Sports,3,83.67,0,251.01
+ORD-1944,2023-12-22,C0469,Returning,North,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-1945,2023-12-15,C0556,Returning,North,In-Store,P027,Home & Garden Item 7,Home & Garden,1,37.2,0.1,37.2
+ORD-1946,2023-12-03,C0751,Returning,East,In-Store,P038,Sports Item 8,Sports,2,108.78,0.1,217.56
+ORD-1947,2023-12-14,C0596,Returning,London,In-Store,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-1948,2023-12-23,C0584,New,East,Mobile App,P033,Sports Item 3,Sports,3,108.12,0,324.36
+ORD-1949,2023-12-02,C0212,VIP,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,3,55.76,0,167.28
+ORD-1950,2023-12-04,C0410,VIP,East,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-1951,2023-12-10,C0390,Returning,West,In-Store,P010,Electronics Item 10,Electronics,2,85.94,0.1,171.88
+ORD-1952,2023-12-07,C0686,Returning,South,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-1953,2023-12-10,C0241,Returning,West,Mobile App,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1954,2023-12-17,C0780,Returning,London,In-Store,P043,Beauty Item 3,Beauty,1,23.36,0.1,23.36
+ORD-1955,2023-12-20,C0553,Returning,East,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-1956,2023-12-24,C0416,Returning,South,Online,P011,Clothing Item 1,Clothing,2,37.96,0,75.92
+ORD-1957,2023-12-18,C0683,New,London,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-1958,2023-12-17,C0310,New,South,In-Store,P002,Electronics Item 2,Electronics,1,83.71,0.1,83.71
+ORD-1959,2023-12-08,C0146,Returning,London,In-Store,P038,Sports Item 8,Sports,1,108.78,0.1,108.78
+ORD-1960,2023-12-16,C0491,Returning,London,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-1961,2023-12-09,C0191,New,North,Mobile App,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-1962,2023-12-05,C0159,New,South,Online,P011,Clothing Item 1,Clothing,1,32.27,0.15,32.27
+ORD-1963,2023-12-10,C0223,VIP,East,Online,P027,Home & Garden Item 7,Home & Garden,3,41.33,0,123.99
+ORD-1964,2023-12-02,C0375,VIP,South,In-Store,P038,Sports Item 8,Sports,1,114.83,0.05,114.83
+ORD-1965,2023-12-02,C0375,VIP,South,In-Store,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-1966,2023-12-18,C0556,Returning,London,In-Store,P016,Clothing Item 6,Clothing,2,68.61,0.05,137.22
+ORD-1967,2023-12-03,C0533,Returning,London,In-Store,P010,Electronics Item 10,Electronics,1,81.17,0.15,81.17
+ORD-1968,2023-12-18,C0271,Returning,East,Online,P030,Home & Garden Item 10,Home & Garden,4,150.92,0.05,603.68
+ORD-1969,2023-12-01,C0459,Returning,North,Mobile App,P018,Clothing Item 8,Clothing,2,69.18,0.1,138.36
+ORD-1970,2023-12-27,C0191,New,London,In-Store,P033,Sports Item 3,Sports,1,102.71,0.05,102.71
+ORD-1971,2023-12-13,C0425,Returning,London,In-Store,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-1972,2023-12-22,C0315,Returning,London,In-Store,P049,Beauty Item 9,Beauty,2,51.77,0.05,103.54
+ORD-1973,2023-12-15,C0104,Returning,London,Online,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-1974,2023-12-01,C0764,Returning,London,Online,P045,Beauty Item 5,Beauty,2,14.81,0.05,29.62
+ORD-1975,2023-12-21,C0485,VIP,North,Online,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-1976,2023-12-27,C0479,New,London,Online,P050,Beauty Item 10,Beauty,2,30.21,0.15,60.42
+ORD-1977,2023-12-07,C0296,Returning,East,Online,P002,Electronics Item 2,Electronics,2,88.36,0.05,176.72
+ORD-1978,2023-12-03,C0604,New,London,In-Store,P046,Beauty Item 6,Beauty,1,22.36,0.15,22.36
+ORD-1979,2023-12-23,C0384,New,London,Online,P013,Clothing Item 3,Clothing,4,16.9,0.05,67.6
+ORD-1980,2023-12-19,C0678,Returning,West,Online,P013,Clothing Item 3,Clothing,2,17.79,0,35.58
+ORD-1981,2023-12-06,C0635,VIP,North,Online,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-1982,2023-12-24,C0729,Returning,London,Online,P044,Beauty Item 4,Beauty,1,25.72,0.15,25.72
+ORD-1983,2023-12-09,C0153,VIP,London,Mobile App,P001,Electronics Item 1,Electronics,3,391.88,0.05,1175.64
+ORD-1984,2023-12-28,C0470,Returning,London,Online,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-1985,2023-12-17,C0423,Returning,London,Mobile App,P015,Clothing Item 5,Clothing,1,74.92,0.1,74.92
+ORD-1986,2024-01-03,C0355,VIP,London,Mobile App,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-1987,2024-01-07,C0124,Returning,North,Online,P041,Beauty Item 1,Beauty,2,59.32,0,118.64
+ORD-1988,2024-01-19,C0155,VIP,London,Mobile App,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-1989,2024-01-27,C0740,Returning,South,Mobile App,P005,Electronics Item 5,Electronics,2,439.82,0.05,879.64
+ORD-1990,2024-01-15,C0166,VIP,West,Online,P004,Electronics Item 4,Electronics,3,196.07,0,588.21
+ORD-1991,2024-01-26,C0204,Returning,North,Mobile App,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-1992,2024-01-22,C0713,Returning,North,Online,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-1993,2024-01-26,C0203,Returning,London,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-1994,2024-01-11,C0709,New,London,In-Store,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-1995,2024-01-23,C0463,Returning,North,Mobile App,P013,Clothing Item 3,Clothing,3,17.79,0,53.37
+ORD-1996,2024-01-14,C0546,Returning,West,In-Store,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-1997,2024-01-17,C0580,New,London,Mobile App,P020,Clothing Item 10,Clothing,2,15.68,0,31.36
+ORD-1998,2024-01-10,C0343,New,London,Online,P001,Electronics Item 1,Electronics,1,391.88,0.05,391.88
+ORD-1999,2024-01-17,C0170,VIP,London,In-Store,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-2000,2024-01-11,C0443,Returning,South,In-Store,P045,Beauty Item 5,Beauty,4,15.59,0,62.36
+ORD-2001,2024-01-20,C0324,New,South,Online,P007,Electronics Item 7,Electronics,1,516.73,0.05,516.73
+ORD-2002,2024-01-01,C0439,VIP,London,In-Store,P030,Home & Garden Item 10,Home & Garden,2,150.92,0.05,301.84
+ORD-2003,2024-01-26,C0466,New,London,Online,P012,Clothing Item 2,Clothing,2,68.06,0,136.12
+ORD-2004,2024-01-01,C0144,Returning,West,Online,P029,Home & Garden Item 9,Home & Garden,1,214.92,0,214.92
+ORD-2005,2024-01-01,C0667,Returning,South,Online,P015,Clothing Item 5,Clothing,3,79.08,0.05,237.24
+ORD-2006,2024-01-08,C0488,Returning,North,Online,P017,Clothing Item 7,Clothing,3,38.15,0,114.45
+ORD-2007,2024-01-21,C0776,VIP,London,Online,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-2008,2024-01-06,C0247,New,London,Mobile App,P040,Sports Item 10,Sports,3,103.04,0.1,309.12
+ORD-2009,2024-01-05,C0751,Returning,London,Online,P025,Home & Garden Item 5,Home & Garden,2,240.16,0,480.32
+ORD-2010,2024-01-08,C0435,Returning,London,Mobile App,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-2011,2024-01-08,C0314,VIP,North,Mobile App,P009,Electronics Item 9,Electronics,3,254.49,0.15,763.47
+ORD-2012,2024-01-24,C0621,VIP,North,In-Store,P043,Beauty Item 3,Beauty,2,25.95,0,51.9
+ORD-2013,2024-01-12,C0585,VIP,West,In-Store,P021,Home & Garden Item 1,Home & Garden,2,205.34,0,410.68
+ORD-2014,2024-01-09,C0340,Returning,West,In-Store,P038,Sports Item 8,Sports,2,108.78,0.1,217.56
+ORD-2015,2024-01-13,C0237,Returning,South,In-Store,P025,Home & Garden Item 5,Home & Garden,2,216.14,0.1,432.28
+ORD-2016,2024-01-25,C0561,Returning,North,In-Store,P023,Home & Garden Item 3,Home & Garden,1,93.35,0.05,93.35
+ORD-2017,2024-01-15,C0339,New,East,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2018,2024-01-09,C0180,Returning,London,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2019,2024-01-26,C0301,New,South,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2020,2024-01-22,C0241,Returning,South,Online,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-2021,2024-01-28,C0513,Returning,London,In-Store,P017,Clothing Item 7,Clothing,1,34.34,0.1,34.34
+ORD-2022,2024-01-13,C0252,Returning,London,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2023,2024-01-28,C0665,Returning,East,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-2024,2024-01-25,C0527,New,East,Mobile App,P022,Home & Garden Item 2,Home & Garden,2,180.57,0,361.14
+ORD-2025,2024-01-07,C0109,New,East,Mobile App,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-2026,2024-01-16,C0650,Returning,London,Mobile App,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-2027,2024-01-10,C0438,VIP,South,Online,P003,Electronics Item 3,Electronics,3,223.02,0,669.06
+ORD-2028,2024-01-19,C0165,VIP,London,In-Store,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-2029,2024-01-18,C0206,New,East,In-Store,P022,Home & Garden Item 2,Home & Garden,2,162.51,0.1,325.02
+ORD-2030,2024-01-22,C0495,New,West,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2031,2024-01-10,C0275,Returning,South,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2032,2024-01-11,C0170,Returning,London,Online,P011,Clothing Item 1,Clothing,4,37.96,0,151.84
+ORD-2033,2024-01-13,C0780,VIP,London,Mobile App,P009,Electronics Item 9,Electronics,3,299.4,0,898.2
+ORD-2034,2024-01-16,C0107,New,North,In-Store,P020,Clothing Item 10,Clothing,2,14.9,0.05,29.8
+ORD-2035,2024-01-05,C0602,VIP,East,Mobile App,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-2036,2024-01-15,C0404,Returning,East,Online,P006,Electronics Item 6,Electronics,1,388.69,0.1,388.69
+ORD-2037,2024-01-13,C0542,Returning,London,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2038,2024-01-15,C0261,New,East,In-Store,P045,Beauty Item 5,Beauty,2,14.03,0.1,28.06
+ORD-2039,2024-01-09,C0605,New,London,In-Store,P043,Beauty Item 3,Beauty,3,24.65,0.05,73.95
+ORD-2040,2024-01-14,C0561,Returning,London,In-Store,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-2041,2024-01-06,C0451,Returning,South,In-Store,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-2042,2024-01-24,C0434,VIP,East,Online,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-2043,2024-01-22,C0582,Returning,London,In-Store,P005,Electronics Item 5,Electronics,1,439.82,0.05,439.82
+ORD-2044,2024-01-27,C0500,New,South,Online,P002,Electronics Item 2,Electronics,2,93.01,0,186.02
+ORD-2045,2024-01-06,C0135,New,North,Mobile App,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-2046,2024-01-22,C0205,Returning,West,In-Store,P004,Electronics Item 4,Electronics,3,176.46,0.1,529.38
+ORD-2047,2024-01-13,C0483,VIP,London,In-Store,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-2048,2024-01-08,C0785,New,South,Online,P002,Electronics Item 2,Electronics,4,93.01,0,372.04
+ORD-2049,2024-01-03,C0210,Returning,South,Mobile App,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-2050,2024-01-27,C0337,Returning,South,In-Store,P013,Clothing Item 3,Clothing,2,16.01,0.1,32.02
+ORD-2051,2024-02-07,C0569,Returning,North,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2052,2024-02-08,C0520,VIP,North,Mobile App,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-2053,2024-02-10,C0357,Returning,London,In-Store,P007,Electronics Item 7,Electronics,2,489.54,0.1,979.08
+ORD-2054,2024-02-04,C0236,Returning,West,Mobile App,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-2055,2024-02-11,C0443,Returning,North,Mobile App,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-2056,2024-02-01,C0113,Returning,London,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-2057,2024-02-08,C0734,Returning,North,Mobile App,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-2058,2024-02-03,C0343,Returning,North,Online,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-2059,2024-02-24,C0140,Returning,West,Mobile App,P048,Beauty Item 8,Beauty,3,29.46,0,88.38
+ORD-2060,2024-02-17,C0450,Returning,London,Online,P019,Clothing Item 9,Clothing,2,99.99,0,199.98
+ORD-2061,2024-02-08,C0327,Returning,South,Online,P043,Beauty Item 3,Beauty,4,23.36,0.1,93.44
+ORD-2062,2024-02-20,C0297,New,London,In-Store,P012,Clothing Item 2,Clothing,1,61.25,0.1,61.25
+ORD-2063,2024-02-02,C0309,Returning,London,Online,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-2064,2024-02-08,C0354,New,West,In-Store,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-2065,2024-02-10,C0468,VIP,South,In-Store,P041,Beauty Item 1,Beauty,1,53.39,0.1,53.39
+ORD-2066,2024-02-13,C0593,VIP,East,In-Store,P028,Home & Garden Item 8,Home & Garden,1,40.13,0.05,40.13
+ORD-2067,2024-02-01,C0279,New,London,In-Store,P006,Electronics Item 6,Electronics,2,388.69,0.1,777.38
+ORD-2068,2024-02-09,C0239,New,East,Online,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-2069,2024-02-23,C0483,Returning,East,Online,P013,Clothing Item 3,Clothing,1,16.01,0.1,16.01
+ORD-2070,2024-02-16,C0756,Returning,East,Online,P026,Home & Garden Item 6,Home & Garden,4,97.42,0,389.68
+ORD-2071,2024-02-19,C0546,New,North,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2072,2024-02-09,C0159,Returning,London,Mobile App,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-2073,2024-02-21,C0792,Returning,East,In-Store,P016,Clothing Item 6,Clothing,1,65.0,0.1,65.0
+ORD-2074,2024-02-01,C0692,New,London,In-Store,P017,Clothing Item 7,Clothing,2,34.34,0.1,68.68
+ORD-2075,2024-02-22,C0700,Returning,London,Online,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-2076,2024-02-03,C0612,Returning,West,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2077,2024-02-18,C0191,VIP,London,Online,P020,Clothing Item 10,Clothing,2,14.9,0.05,29.8
+ORD-2078,2024-02-04,C0507,New,London,Mobile App,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2079,2024-02-23,C0637,Returning,South,Mobile App,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2080,2024-02-14,C0614,Returning,London,In-Store,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-2081,2024-02-04,C0296,VIP,East,Mobile App,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-2082,2024-02-09,C0270,VIP,London,Mobile App,P029,Home & Garden Item 9,Home & Garden,2,204.17,0.05,408.34
+ORD-2083,2024-02-03,C0596,New,South,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2084,2024-02-22,C0142,Returning,London,Online,P018,Clothing Item 8,Clothing,2,76.87,0,153.74
+ORD-2085,2024-02-04,C0597,Returning,South,Mobile App,P025,Home & Garden Item 5,Home & Garden,2,204.14,0.15,408.28
+ORD-2086,2024-02-16,C0469,VIP,London,In-Store,P022,Home & Garden Item 2,Home & Garden,1,162.51,0.1,162.51
+ORD-2087,2024-02-22,C0511,VIP,East,In-Store,P023,Home & Garden Item 3,Home & Garden,3,88.43,0.1,265.29
+ORD-2088,2024-02-24,C0354,New,London,Mobile App,P002,Electronics Item 2,Electronics,2,83.71,0.1,167.42
+ORD-2089,2024-02-12,C0429,Returning,East,In-Store,P031,Sports Item 1,Sports,1,142.59,0.05,142.59
+ORD-2090,2024-02-01,C0509,Returning,London,Mobile App,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-2091,2024-02-24,C0774,Returning,London,Online,P028,Home & Garden Item 8,Home & Garden,3,38.02,0.1,114.06
+ORD-2092,2024-02-28,C0632,New,London,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-2093,2024-02-19,C0661,Returning,London,In-Store,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-2094,2024-02-28,C0274,New,East,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2095,2024-02-25,C0492,VIP,London,In-Store,P007,Electronics Item 7,Electronics,1,516.73,0.05,516.73
+ORD-2096,2024-02-25,C0647,New,South,In-Store,P043,Beauty Item 3,Beauty,1,23.36,0.1,23.36
+ORD-2097,2024-02-21,C0715,Returning,London,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-2098,2024-02-03,C0675,Returning,London,Online,P046,Beauty Item 6,Beauty,2,24.98,0.05,49.96
+ORD-2099,2024-02-28,C0706,New,East,Online,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-2100,2024-02-07,C0101,Returning,London,Online,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-2101,2024-02-10,C0229,Returning,North,In-Store,P025,Home & Garden Item 5,Home & Garden,4,240.16,0,960.64
+ORD-2102,2024-02-17,C0403,New,London,In-Store,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-2103,2024-02-27,C0135,VIP,South,In-Store,P010,Electronics Item 10,Electronics,2,90.72,0.05,181.44
+ORD-2104,2024-02-20,C0320,Returning,South,In-Store,P045,Beauty Item 5,Beauty,1,13.25,0.15,13.25
+ORD-2105,2024-02-16,C0315,VIP,South,Mobile App,P004,Electronics Item 4,Electronics,4,196.07,0,784.28
+ORD-2106,2024-02-28,C0599,Returning,London,Mobile App,P045,Beauty Item 5,Beauty,2,14.03,0.1,28.06
+ORD-2107,2024-02-24,C0501,New,East,Mobile App,P043,Beauty Item 3,Beauty,3,25.95,0,77.85
+ORD-2108,2024-02-11,C0299,New,East,In-Store,P023,Home & Garden Item 3,Home & Garden,2,93.35,0.05,186.7
+ORD-2109,2024-02-23,C0155,VIP,London,Online,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2110,2024-02-28,C0398,Returning,London,Online,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-2111,2024-03-26,C0251,Returning,London,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-2112,2024-03-13,C0153,New,London,In-Store,P011,Clothing Item 1,Clothing,3,34.16,0.1,102.48
+ORD-2113,2024-03-04,C0221,New,London,In-Store,P038,Sports Item 8,Sports,1,114.83,0.05,114.83
+ORD-2114,2024-03-08,C0786,Returning,East,Online,P039,Sports Item 9,Sports,4,150.63,0.05,602.52
+ORD-2115,2024-03-22,C0219,New,North,In-Store,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-2116,2024-03-03,C0196,Returning,North,In-Store,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-2117,2024-03-26,C0433,New,West,Online,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-2118,2024-03-03,C0669,New,London,Mobile App,P035,Sports Item 5,Sports,1,75.3,0.1,75.3
+ORD-2119,2024-03-27,C0767,Returning,West,Mobile App,P032,Sports Item 2,Sports,1,124.3,0.1,124.3
+ORD-2120,2024-03-04,C0284,Returning,London,Online,P043,Beauty Item 3,Beauty,3,25.95,0,77.85
+ORD-2121,2024-03-01,C0189,Returning,West,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2122,2024-03-18,C0657,Returning,South,Mobile App,P006,Electronics Item 6,Electronics,4,431.88,0,1727.52
+ORD-2123,2024-03-06,C0400,VIP,East,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2124,2024-03-22,C0460,VIP,West,Online,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-2125,2024-03-20,C0245,New,West,Online,P007,Electronics Item 7,Electronics,2,543.93,0,1087.86
+ORD-2126,2024-03-10,C0231,Returning,London,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-2127,2024-03-24,C0567,New,London,Online,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-2128,2024-03-03,C0748,New,London,In-Store,P045,Beauty Item 5,Beauty,1,14.81,0.05,14.81
+ORD-2129,2024-03-23,C0257,Returning,London,In-Store,P037,Sports Item 7,Sports,2,138.2,0.1,276.4
+ORD-2130,2024-03-11,C0800,Returning,London,In-Store,P002,Electronics Item 2,Electronics,4,93.01,0,372.04
+ORD-2131,2024-03-18,C0331,New,East,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2132,2024-03-09,C0279,VIP,North,Online,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-2133,2024-03-17,C0388,Returning,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2134,2024-03-18,C0453,Returning,South,Online,P004,Electronics Item 4,Electronics,1,176.46,0.1,176.46
+ORD-2135,2024-03-26,C0706,Returning,London,Mobile App,P035,Sports Item 5,Sports,2,75.3,0.1,150.6
+ORD-2136,2024-03-05,C0154,Returning,South,In-Store,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2137,2024-03-24,C0287,Returning,London,Online,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-2138,2024-03-15,C0334,Returning,London,Mobile App,P033,Sports Item 3,Sports,1,91.9,0.15,91.9
+ORD-2139,2024-03-10,C0181,New,London,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2140,2024-03-03,C0604,New,London,Mobile App,P011,Clothing Item 1,Clothing,2,37.96,0,75.92
+ORD-2141,2024-03-26,C0609,New,London,Mobile App,P028,Home & Garden Item 8,Home & Garden,2,38.02,0.1,76.04
+ORD-2142,2024-03-17,C0107,VIP,London,In-Store,P035,Sports Item 5,Sports,2,79.49,0.05,158.98
+ORD-2143,2024-03-23,C0640,VIP,East,In-Store,P023,Home & Garden Item 3,Home & Garden,1,88.43,0.1,88.43
+ORD-2144,2024-03-22,C0176,New,London,In-Store,P011,Clothing Item 1,Clothing,2,34.16,0.1,68.32
+ORD-2145,2024-03-12,C0795,New,London,In-Store,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-2146,2024-03-08,C0102,New,London,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2147,2024-03-24,C0136,Returning,London,Online,P020,Clothing Item 10,Clothing,3,13.33,0.15,39.99
+ORD-2148,2024-03-15,C0462,Returning,London,Mobile App,P004,Electronics Item 4,Electronics,1,186.27,0.05,186.27
+ORD-2149,2024-03-04,C0302,Returning,North,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2150,2024-03-03,C0772,New,West,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2151,2024-03-09,C0375,Returning,South,Online,P020,Clothing Item 10,Clothing,1,14.11,0.1,14.11
+ORD-2152,2024-03-04,C0303,Returning,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,214.92,0,214.92
+ORD-2153,2024-03-04,C0782,New,South,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-2154,2024-03-07,C0798,Returning,London,Mobile App,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2155,2024-03-23,C0498,VIP,North,Mobile App,P050,Beauty Item 10,Beauty,3,35.54,0,106.62
+ORD-2156,2024-03-05,C0800,New,North,Online,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-2157,2024-03-08,C0396,Returning,North,Mobile App,P028,Home & Garden Item 8,Home & Garden,4,40.13,0.05,160.52
+ORD-2158,2024-03-10,C0387,New,West,Mobile App,P016,Clothing Item 6,Clothing,2,68.61,0.05,137.22
+ORD-2159,2024-03-25,C0205,New,North,Online,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-2160,2024-03-23,C0235,New,London,In-Store,P013,Clothing Item 3,Clothing,4,16.9,0.05,67.6
+ORD-2161,2024-03-13,C0152,New,North,Mobile App,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-2162,2024-03-13,C0162,Returning,East,Online,P041,Beauty Item 1,Beauty,4,59.32,0,237.28
+ORD-2163,2024-03-17,C0528,Returning,East,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2164,2024-03-08,C0392,Returning,South,Online,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-2165,2024-03-16,C0199,Returning,South,In-Store,P028,Home & Garden Item 8,Home & Garden,1,38.02,0.1,38.02
+ORD-2166,2024-03-22,C0641,Returning,North,In-Store,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2167,2024-03-20,C0716,Returning,East,In-Store,P014,Clothing Item 4,Clothing,2,35.88,0,71.76
+ORD-2168,2024-03-04,C0201,Returning,North,Mobile App,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-2169,2024-03-03,C0144,Returning,London,In-Store,P020,Clothing Item 10,Clothing,2,13.33,0.15,26.66
+ORD-2170,2024-03-05,C0455,Returning,South,In-Store,P017,Clothing Item 7,Clothing,3,34.34,0.1,103.02
+ORD-2171,2024-03-12,C0122,Returning,East,In-Store,P028,Home & Garden Item 8,Home & Garden,1,38.02,0.1,38.02
+ORD-2172,2024-03-06,C0294,VIP,West,In-Store,P009,Electronics Item 9,Electronics,1,254.49,0.15,254.49
+ORD-2173,2024-03-24,C0493,Returning,London,In-Store,P035,Sports Item 5,Sports,3,71.12,0.15,213.36
+ORD-2174,2024-03-18,C0706,Returning,London,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2175,2024-04-23,C0410,Returning,North,Mobile App,P033,Sports Item 3,Sports,1,102.71,0.05,102.71
+ORD-2176,2024-04-28,C0754,New,South,In-Store,P036,Sports Item 6,Sports,1,105.04,0.05,105.04
+ORD-2177,2024-04-05,C0354,Returning,London,Online,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2178,2024-04-27,C0185,Returning,South,Online,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-2179,2024-04-23,C0158,Returning,London,Online,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2180,2024-04-21,C0116,New,London,Mobile App,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-2181,2024-04-18,C0769,Returning,London,Mobile App,P050,Beauty Item 10,Beauty,2,33.76,0.05,67.52
+ORD-2182,2024-04-09,C0744,New,London,In-Store,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-2183,2024-04-26,C0590,Returning,London,Online,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2184,2024-04-03,C0121,Returning,West,In-Store,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-2185,2024-04-10,C0536,New,North,Online,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2186,2024-04-08,C0717,VIP,East,In-Store,P026,Home & Garden Item 6,Home & Garden,1,92.55,0.05,92.55
+ORD-2187,2024-04-04,C0354,New,East,Online,P001,Electronics Item 1,Electronics,2,391.88,0.05,783.76
+ORD-2188,2024-04-25,C0208,New,North,Online,P041,Beauty Item 1,Beauty,2,56.35,0.05,112.7
+ORD-2189,2024-04-18,C0554,Returning,London,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2190,2024-04-27,C0656,New,North,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2191,2024-04-04,C0245,VIP,North,Online,P035,Sports Item 5,Sports,1,83.67,0,83.67
+ORD-2192,2024-04-01,C0800,New,London,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2193,2024-04-13,C0388,VIP,London,In-Store,P008,Electronics Item 8,Electronics,1,106.43,0.15,106.43
+ORD-2194,2024-04-12,C0719,VIP,North,Online,P024,Home & Garden Item 4,Home & Garden,3,50.18,0.1,150.54
+ORD-2195,2024-04-05,C0739,Returning,North,In-Store,P039,Sports Item 9,Sports,1,142.7,0.1,142.7
+ORD-2196,2024-04-27,C0178,VIP,South,Mobile App,P018,Clothing Item 8,Clothing,3,73.03,0.05,219.09
+ORD-2197,2024-04-26,C0557,New,North,Mobile App,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-2198,2024-04-24,C0248,Returning,London,Mobile App,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-2199,2024-04-03,C0523,Returning,South,Online,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-2200,2024-04-20,C0651,Returning,London,Online,P042,Beauty Item 2,Beauty,3,13.21,0,39.63
+ORD-2201,2024-04-18,C0324,Returning,West,In-Store,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-2202,2024-04-23,C0236,Returning,North,Online,P014,Clothing Item 4,Clothing,4,35.88,0,143.52
+ORD-2203,2024-04-04,C0664,New,North,Online,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-2204,2024-04-14,C0246,Returning,South,Mobile App,P004,Electronics Item 4,Electronics,2,196.07,0,392.14
+ORD-2205,2024-04-13,C0708,New,London,In-Store,P028,Home & Garden Item 8,Home & Garden,1,40.13,0.05,40.13
+ORD-2206,2024-04-28,C0526,Returning,North,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2207,2024-04-05,C0445,Returning,London,In-Store,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-2208,2024-04-15,C0277,Returning,London,In-Store,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-2209,2024-04-17,C0364,Returning,North,Online,P028,Home & Garden Item 8,Home & Garden,2,38.02,0.1,76.04
+ORD-2210,2024-04-19,C0228,Returning,West,In-Store,P028,Home & Garden Item 8,Home & Garden,3,42.24,0,126.72
+ORD-2211,2024-04-24,C0179,Returning,South,In-Store,P015,Clothing Item 5,Clothing,1,74.92,0.1,74.92
+ORD-2212,2024-04-27,C0762,VIP,London,In-Store,P042,Beauty Item 2,Beauty,2,11.89,0.1,23.78
+ORD-2213,2024-04-14,C0345,Returning,South,Online,P005,Electronics Item 5,Electronics,1,439.82,0.05,439.82
+ORD-2214,2024-04-10,C0664,Returning,North,Online,P014,Clothing Item 4,Clothing,2,34.09,0.05,68.18
+ORD-2215,2024-04-07,C0595,New,London,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2216,2024-04-02,C0507,New,North,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2217,2024-04-17,C0439,Returning,South,Mobile App,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2218,2024-04-14,C0700,Returning,London,In-Store,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-2219,2024-04-28,C0337,Returning,London,Online,P010,Electronics Item 10,Electronics,2,95.49,0,190.98
+ORD-2220,2024-04-07,C0723,VIP,London,In-Store,P050,Beauty Item 10,Beauty,2,30.21,0.15,60.42
+ORD-2221,2024-04-21,C0541,Returning,West,Mobile App,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-2222,2024-04-02,C0256,Returning,London,Mobile App,P025,Home & Garden Item 5,Home & Garden,1,204.14,0.15,204.14
+ORD-2223,2024-04-19,C0189,VIP,London,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-2224,2024-04-16,C0191,Returning,North,Online,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-2225,2024-04-03,C0552,Returning,North,Mobile App,P017,Clothing Item 7,Clothing,4,32.43,0.15,129.72
+ORD-2226,2024-04-21,C0518,New,London,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-2227,2024-04-28,C0798,Returning,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-2228,2024-04-14,C0350,New,West,Online,P044,Beauty Item 4,Beauty,1,25.72,0.15,25.72
+ORD-2229,2024-04-23,C0174,Returning,London,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-2230,2024-04-08,C0211,VIP,East,In-Store,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-2231,2024-04-03,C0424,Returning,South,Online,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2232,2024-04-11,C0581,Returning,London,In-Store,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2233,2024-04-05,C0470,New,London,Online,P003,Electronics Item 3,Electronics,4,211.87,0.05,847.48
+ORD-2234,2024-04-26,C0358,Returning,East,In-Store,P004,Electronics Item 4,Electronics,1,186.27,0.05,186.27
+ORD-2235,2024-04-21,C0529,Returning,North,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2236,2024-05-09,C0457,New,South,Online,P028,Home & Garden Item 8,Home & Garden,1,40.13,0.05,40.13
+ORD-2237,2024-05-14,C0110,Returning,West,In-Store,P011,Clothing Item 1,Clothing,4,34.16,0.1,136.64
+ORD-2238,2024-05-18,C0424,Returning,London,In-Store,P005,Electronics Item 5,Electronics,2,462.97,0,925.94
+ORD-2239,2024-05-01,C0369,Returning,North,In-Store,P010,Electronics Item 10,Electronics,1,90.72,0.05,90.72
+ORD-2240,2024-05-17,C0137,Returning,London,Mobile App,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-2241,2024-05-07,C0456,Returning,London,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-2242,2024-05-07,C0409,Returning,London,Mobile App,P037,Sports Item 7,Sports,4,153.56,0,614.24
+ORD-2243,2024-05-10,C0460,Returning,West,Mobile App,P045,Beauty Item 5,Beauty,1,13.25,0.15,13.25
+ORD-2244,2024-05-12,C0666,Returning,London,In-Store,P049,Beauty Item 9,Beauty,1,49.05,0.1,49.05
+ORD-2245,2024-05-20,C0735,New,North,In-Store,P019,Clothing Item 9,Clothing,3,94.99,0.05,284.97
+ORD-2246,2024-05-28,C0206,VIP,North,Online,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-2247,2024-05-16,C0396,New,London,In-Store,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-2248,2024-05-28,C0227,VIP,East,Online,P030,Home & Garden Item 10,Home & Garden,2,158.86,0,317.72
+ORD-2249,2024-05-12,C0505,Returning,London,Mobile App,P027,Home & Garden Item 7,Home & Garden,3,39.26,0.05,117.78
+ORD-2250,2024-05-01,C0524,New,London,Mobile App,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-2251,2024-05-22,C0631,Returning,South,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2252,2024-05-27,C0500,New,London,Online,P011,Clothing Item 1,Clothing,4,32.27,0.15,129.08
+ORD-2253,2024-05-07,C0751,New,London,Online,P004,Electronics Item 4,Electronics,2,196.07,0,392.14
+ORD-2254,2024-05-13,C0229,New,London,Online,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-2255,2024-05-17,C0430,Returning,North,In-Store,P026,Home & Garden Item 6,Home & Garden,3,92.55,0.05,277.65
+ORD-2256,2024-05-07,C0656,New,North,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-2257,2024-05-03,C0466,Returning,West,Online,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2258,2024-05-06,C0487,Returning,South,Mobile App,P020,Clothing Item 10,Clothing,1,14.11,0.1,14.11
+ORD-2259,2024-05-25,C0693,Returning,South,Online,P006,Electronics Item 6,Electronics,3,410.29,0.05,1230.87
+ORD-2260,2024-05-28,C0179,New,North,In-Store,P039,Sports Item 9,Sports,1,158.56,0,158.56
+ORD-2261,2024-05-16,C0175,New,London,Mobile App,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-2262,2024-05-16,C0561,Returning,London,Online,P044,Beauty Item 4,Beauty,1,27.23,0.1,27.23
+ORD-2263,2024-05-26,C0220,VIP,North,Online,P012,Clothing Item 2,Clothing,2,64.66,0.05,129.32
+ORD-2264,2024-05-11,C0224,New,London,In-Store,P040,Sports Item 10,Sports,2,108.77,0.05,217.54
+ORD-2265,2024-05-07,C0322,New,London,In-Store,P034,Sports Item 4,Sports,1,158.25,0.1,158.25
+ORD-2266,2024-05-01,C0304,New,South,Online,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-2267,2024-05-03,C0297,VIP,East,In-Store,P019,Clothing Item 9,Clothing,1,89.99,0.1,89.99
+ORD-2268,2024-05-09,C0419,Returning,North,In-Store,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-2269,2024-05-06,C0378,Returning,London,Mobile App,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2270,2024-05-27,C0747,Returning,South,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-2271,2024-05-27,C0718,Returning,North,Online,P003,Electronics Item 3,Electronics,4,223.02,0,892.08
+ORD-2272,2024-05-27,C0430,New,London,Mobile App,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2273,2024-05-14,C0421,New,London,Online,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-2274,2024-05-04,C0675,VIP,North,In-Store,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-2275,2024-05-03,C0787,VIP,East,In-Store,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-2276,2024-05-03,C0605,New,West,In-Store,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-2277,2024-05-16,C0492,Returning,North,Online,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2278,2024-05-08,C0572,New,West,Online,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-2279,2024-05-10,C0760,New,North,Mobile App,P003,Electronics Item 3,Electronics,3,200.72,0.1,602.16
+ORD-2280,2024-05-01,C0509,Returning,North,Online,P027,Home & Garden Item 7,Home & Garden,2,41.33,0,82.66
+ORD-2281,2024-05-03,C0605,VIP,West,Online,P040,Sports Item 10,Sports,1,114.49,0,114.49
+ORD-2282,2024-05-28,C0110,New,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,3,55.76,0,167.28
+ORD-2283,2024-05-05,C0477,New,North,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2284,2024-05-27,C0213,Returning,London,Mobile App,P045,Beauty Item 5,Beauty,3,15.59,0,46.77
+ORD-2285,2024-05-02,C0274,Returning,London,Online,P022,Home & Garden Item 2,Home & Garden,2,171.54,0.05,343.08
+ORD-2286,2024-05-05,C0523,VIP,West,Online,P021,Home & Garden Item 1,Home & Garden,3,195.07,0.05,585.21
+ORD-2287,2024-06-21,C0387,Returning,East,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2288,2024-06-11,C0348,Returning,London,In-Store,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2289,2024-06-22,C0113,New,London,Mobile App,P045,Beauty Item 5,Beauty,1,13.25,0.15,13.25
+ORD-2290,2024-06-22,C0640,VIP,South,Mobile App,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-2291,2024-06-17,C0208,VIP,London,Mobile App,P020,Clothing Item 10,Clothing,2,14.9,0.05,29.8
+ORD-2292,2024-06-05,C0292,Returning,South,Online,P029,Home & Garden Item 9,Home & Garden,3,214.92,0,644.76
+ORD-2293,2024-06-03,C0572,New,South,Online,P020,Clothing Item 10,Clothing,4,15.68,0,62.72
+ORD-2294,2024-06-04,C0563,Returning,London,Online,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-2295,2024-06-12,C0541,Returning,South,Mobile App,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2296,2024-06-17,C0401,Returning,South,In-Store,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-2297,2024-06-07,C0354,New,East,In-Store,P034,Sports Item 4,Sports,2,175.83,0,351.66
+ORD-2298,2024-06-04,C0382,Returning,South,Online,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-2299,2024-06-08,C0374,VIP,London,In-Store,P026,Home & Garden Item 6,Home & Garden,1,92.55,0.05,92.55
+ORD-2300,2024-06-16,C0103,New,South,Mobile App,P023,Home & Garden Item 3,Home & Garden,2,93.35,0.05,186.7
+ORD-2301,2024-06-04,C0344,VIP,South,Mobile App,P040,Sports Item 10,Sports,1,114.49,0,114.49
+ORD-2302,2024-06-06,C0782,VIP,South,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2303,2024-06-16,C0109,Returning,East,Online,P017,Clothing Item 7,Clothing,3,38.15,0,114.45
+ORD-2304,2024-06-20,C0680,VIP,East,In-Store,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2305,2024-06-22,C0202,Returning,London,Mobile App,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-2306,2024-06-10,C0598,New,London,Online,P032,Sports Item 2,Sports,2,117.39,0.15,234.78
+ORD-2307,2024-06-09,C0779,Returning,East,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-2308,2024-06-28,C0121,Returning,London,Mobile App,P031,Sports Item 1,Sports,1,142.59,0.05,142.59
+ORD-2309,2024-06-05,C0691,New,London,Mobile App,P043,Beauty Item 3,Beauty,4,25.95,0,103.8
+ORD-2310,2024-06-24,C0380,Returning,London,In-Store,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-2311,2024-06-21,C0795,New,London,Mobile App,P029,Home & Garden Item 9,Home & Garden,4,193.43,0.1,773.72
+ORD-2312,2024-06-12,C0693,New,London,Online,P027,Home & Garden Item 7,Home & Garden,3,41.33,0,123.99
+ORD-2313,2024-06-17,C0455,VIP,London,Mobile App,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2314,2024-06-10,C0396,Returning,North,Online,P044,Beauty Item 4,Beauty,1,28.75,0.05,28.75
+ORD-2315,2024-06-20,C0141,New,West,Online,P032,Sports Item 2,Sports,1,131.2,0.05,131.2
+ORD-2316,2024-06-07,C0151,VIP,South,In-Store,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-2317,2024-06-09,C0188,New,North,Mobile App,P033,Sports Item 3,Sports,2,102.71,0.05,205.42
+ORD-2318,2024-06-23,C0132,New,South,Mobile App,P013,Clothing Item 3,Clothing,1,16.01,0.1,16.01
+ORD-2319,2024-06-16,C0200,VIP,London,Online,P044,Beauty Item 4,Beauty,2,30.26,0,60.52
+ORD-2320,2024-06-09,C0799,Returning,London,In-Store,P012,Clothing Item 2,Clothing,2,64.66,0.05,129.32
+ORD-2321,2024-06-25,C0743,New,South,Online,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-2322,2024-06-15,C0615,Returning,West,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2323,2024-06-22,C0127,VIP,London,In-Store,P028,Home & Garden Item 8,Home & Garden,1,35.9,0.15,35.9
+ORD-2324,2024-06-25,C0482,Returning,East,Mobile App,P040,Sports Item 10,Sports,3,108.77,0.05,326.31
+ORD-2325,2024-06-05,C0786,New,London,Mobile App,P019,Clothing Item 9,Clothing,1,89.99,0.1,89.99
+ORD-2326,2024-06-01,C0765,New,East,Mobile App,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2327,2024-06-04,C0224,VIP,South,Online,P019,Clothing Item 9,Clothing,2,94.99,0.05,189.98
+ORD-2328,2024-06-24,C0607,Returning,West,In-Store,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2329,2024-06-05,C0596,New,South,In-Store,P010,Electronics Item 10,Electronics,1,85.94,0.1,85.94
+ORD-2330,2024-06-20,C0353,Returning,London,Online,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-2331,2024-06-07,C0514,New,North,Online,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-2332,2024-06-16,C0773,Returning,London,Mobile App,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-2333,2024-06-20,C0274,Returning,North,Online,P002,Electronics Item 2,Electronics,1,83.71,0.1,83.71
+ORD-2334,2024-06-17,C0476,Returning,London,In-Store,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-2335,2024-06-22,C0390,New,South,Online,P007,Electronics Item 7,Electronics,1,489.54,0.1,489.54
+ORD-2336,2024-06-15,C0734,VIP,North,Online,P038,Sports Item 8,Sports,1,114.83,0.05,114.83
+ORD-2337,2024-06-15,C0262,New,North,Mobile App,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2338,2024-06-12,C0164,Returning,West,Mobile App,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-2339,2024-06-06,C0243,VIP,London,Online,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-2340,2024-06-09,C0720,VIP,London,In-Store,P026,Home & Garden Item 6,Home & Garden,1,87.68,0.1,87.68
+ORD-2341,2024-06-22,C0694,Returning,South,In-Store,P033,Sports Item 3,Sports,2,108.12,0,216.24
+ORD-2342,2024-06-12,C0198,New,West,Mobile App,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-2343,2024-06-22,C0342,Returning,North,Mobile App,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-2344,2024-06-04,C0726,New,London,Online,P025,Home & Garden Item 5,Home & Garden,2,240.16,0,480.32
+ORD-2345,2024-06-09,C0130,Returning,North,Mobile App,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-2346,2024-06-06,C0602,New,South,In-Store,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-2347,2024-06-15,C0296,VIP,London,Online,P048,Beauty Item 8,Beauty,1,26.51,0.1,26.51
+ORD-2348,2024-06-03,C0517,New,West,In-Store,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-2349,2024-06-19,C0640,Returning,West,Online,P012,Clothing Item 2,Clothing,2,57.85,0.15,115.7
+ORD-2350,2024-07-19,C0537,New,London,In-Store,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2351,2024-07-21,C0610,New,East,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2352,2024-07-08,C0466,New,North,In-Store,P002,Electronics Item 2,Electronics,1,83.71,0.1,83.71
+ORD-2353,2024-07-03,C0725,VIP,London,Online,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-2354,2024-07-17,C0369,VIP,South,In-Store,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-2355,2024-07-21,C0309,New,North,Online,P017,Clothing Item 7,Clothing,1,34.34,0.1,34.34
+ORD-2356,2024-07-18,C0174,New,London,Online,P049,Beauty Item 9,Beauty,2,49.05,0.1,98.1
+ORD-2357,2024-07-26,C0172,Returning,London,Mobile App,P045,Beauty Item 5,Beauty,3,14.03,0.1,42.09
+ORD-2358,2024-07-14,C0206,Returning,West,In-Store,P006,Electronics Item 6,Electronics,3,431.88,0,1295.64
+ORD-2359,2024-07-02,C0333,VIP,West,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-2360,2024-07-01,C0118,Returning,London,Online,P013,Clothing Item 3,Clothing,1,16.01,0.1,16.01
+ORD-2361,2024-07-18,C0241,Returning,West,Online,P025,Home & Garden Item 5,Home & Garden,2,240.16,0,480.32
+ORD-2362,2024-07-04,C0343,VIP,East,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-2363,2024-07-08,C0681,Returning,North,Online,P027,Home & Garden Item 7,Home & Garden,2,37.2,0.1,74.4
+ORD-2364,2024-07-02,C0549,New,London,Online,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2365,2024-07-06,C0720,New,South,Online,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-2366,2024-07-13,C0465,New,East,Online,P005,Electronics Item 5,Electronics,1,416.67,0.1,416.67
+ORD-2367,2024-07-28,C0373,Returning,South,In-Store,P024,Home & Garden Item 4,Home & Garden,2,52.97,0.05,105.94
+ORD-2368,2024-07-11,C0180,Returning,London,In-Store,P004,Electronics Item 4,Electronics,1,176.46,0.1,176.46
+ORD-2369,2024-07-07,C0481,New,London,Mobile App,P034,Sports Item 4,Sports,1,167.04,0.05,167.04
+ORD-2370,2024-07-24,C0216,Returning,London,Online,P016,Clothing Item 6,Clothing,2,68.61,0.05,137.22
+ORD-2371,2024-07-01,C0161,VIP,West,Online,P018,Clothing Item 8,Clothing,2,76.87,0,153.74
+ORD-2372,2024-07-09,C0310,New,London,Online,P002,Electronics Item 2,Electronics,3,93.01,0,279.03
+ORD-2373,2024-07-13,C0723,VIP,South,In-Store,P004,Electronics Item 4,Electronics,2,186.27,0.05,372.54
+ORD-2374,2024-07-25,C0449,Returning,London,Mobile App,P017,Clothing Item 7,Clothing,2,38.15,0,76.3
+ORD-2375,2024-07-24,C0666,VIP,London,In-Store,P028,Home & Garden Item 8,Home & Garden,2,38.02,0.1,76.04
+ORD-2376,2024-07-13,C0686,Returning,London,Mobile App,P019,Clothing Item 9,Clothing,3,89.99,0.1,269.97
+ORD-2377,2024-07-24,C0115,New,West,In-Store,P011,Clothing Item 1,Clothing,4,34.16,0.1,136.64
+ORD-2378,2024-07-09,C0684,New,London,Mobile App,P006,Electronics Item 6,Electronics,4,410.29,0.05,1641.16
+ORD-2379,2024-07-13,C0722,VIP,North,Online,P018,Clothing Item 8,Clothing,2,73.03,0.05,146.06
+ORD-2380,2024-07-01,C0109,New,North,In-Store,P021,Home & Garden Item 1,Home & Garden,3,184.81,0.1,554.43
+ORD-2381,2024-07-15,C0181,New,North,Online,P041,Beauty Item 1,Beauty,3,59.32,0,177.96
+ORD-2382,2024-07-09,C0606,New,London,In-Store,P005,Electronics Item 5,Electronics,1,439.82,0.05,439.82
+ORD-2383,2024-07-05,C0288,Returning,South,Online,P040,Sports Item 10,Sports,2,114.49,0,228.98
+ORD-2384,2024-07-22,C0365,Returning,West,In-Store,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-2385,2024-07-09,C0211,New,North,Mobile App,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-2386,2024-07-03,C0797,Returning,West,Online,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-2387,2024-07-14,C0517,Returning,North,In-Store,P019,Clothing Item 9,Clothing,1,94.99,0.05,94.99
+ORD-2388,2024-07-21,C0253,New,East,Mobile App,P019,Clothing Item 9,Clothing,2,99.99,0,199.98
+ORD-2389,2024-07-19,C0452,Returning,North,In-Store,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-2390,2024-07-07,C0179,New,East,In-Store,P043,Beauty Item 3,Beauty,2,23.36,0.1,46.72
+ORD-2391,2024-07-08,C0640,Returning,West,Mobile App,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2392,2024-07-26,C0349,Returning,North,In-Store,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2393,2024-07-11,C0346,VIP,South,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-2394,2024-07-15,C0470,New,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-2395,2024-07-21,C0650,VIP,West,Online,P027,Home & Garden Item 7,Home & Garden,1,37.2,0.1,37.2
+ORD-2396,2024-07-08,C0449,Returning,London,Online,P038,Sports Item 8,Sports,2,114.83,0.05,229.66
+ORD-2397,2024-07-11,C0302,Returning,North,Online,P033,Sports Item 3,Sports,4,108.12,0,432.48
+ORD-2398,2024-07-06,C0581,Returning,London,Online,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-2399,2024-07-24,C0627,New,North,Mobile App,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2400,2024-07-28,C0400,Returning,West,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2401,2024-08-04,C0146,VIP,South,Mobile App,P022,Home & Garden Item 2,Home & Garden,2,171.54,0.05,343.08
+ORD-2402,2024-08-03,C0546,Returning,London,Online,P029,Home & Garden Item 9,Home & Garden,3,204.17,0.05,612.51
+ORD-2403,2024-08-10,C0185,VIP,London,In-Store,P047,Beauty Item 7,Beauty,1,15.36,0.1,15.36
+ORD-2404,2024-08-05,C0702,New,London,In-Store,P024,Home & Garden Item 4,Home & Garden,2,55.76,0,111.52
+ORD-2405,2024-08-09,C0637,Returning,London,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2406,2024-08-19,C0246,New,West,Mobile App,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-2407,2024-08-02,C0201,Returning,London,In-Store,P047,Beauty Item 7,Beauty,1,16.22,0.05,16.22
+ORD-2408,2024-08-12,C0365,New,South,Online,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2409,2024-08-20,C0620,Returning,London,Mobile App,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-2410,2024-08-25,C0126,New,North,In-Store,P003,Electronics Item 3,Electronics,4,211.87,0.05,847.48
+ORD-2411,2024-08-12,C0564,New,South,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-2412,2024-08-10,C0385,VIP,London,In-Store,P008,Electronics Item 8,Electronics,1,125.21,0,125.21
+ORD-2413,2024-08-24,C0260,New,London,Mobile App,P006,Electronics Item 6,Electronics,2,431.88,0,863.76
+ORD-2414,2024-08-17,C0139,Returning,South,In-Store,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-2415,2024-08-14,C0136,VIP,North,In-Store,P034,Sports Item 4,Sports,1,158.25,0.1,158.25
+ORD-2416,2024-08-21,C0371,Returning,London,Online,P038,Sports Item 8,Sports,1,108.78,0.1,108.78
+ORD-2417,2024-08-16,C0190,Returning,North,Mobile App,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2418,2024-08-17,C0139,Returning,London,In-Store,P001,Electronics Item 1,Electronics,1,391.88,0.05,391.88
+ORD-2419,2024-08-14,C0284,Returning,London,In-Store,P041,Beauty Item 1,Beauty,2,56.35,0.05,112.7
+ORD-2420,2024-08-10,C0465,Returning,London,Mobile App,P043,Beauty Item 3,Beauty,1,24.65,0.05,24.65
+ORD-2421,2024-08-18,C0529,Returning,West,Online,P008,Electronics Item 8,Electronics,4,112.69,0.1,450.76
+ORD-2422,2024-08-15,C0507,Returning,South,In-Store,P008,Electronics Item 8,Electronics,1,106.43,0.15,106.43
+ORD-2423,2024-08-23,C0374,New,North,Mobile App,P032,Sports Item 2,Sports,2,131.2,0.05,262.4
+ORD-2424,2024-08-17,C0425,New,South,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-2425,2024-08-14,C0751,New,East,In-Store,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-2426,2024-08-27,C0728,Returning,North,In-Store,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-2427,2024-08-20,C0441,Returning,South,In-Store,P002,Electronics Item 2,Electronics,4,93.01,0,372.04
+ORD-2428,2024-08-12,C0648,VIP,London,In-Store,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-2429,2024-08-13,C0354,New,London,Online,P011,Clothing Item 1,Clothing,3,37.96,0,113.88
+ORD-2430,2024-08-01,C0260,Returning,North,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2431,2024-08-10,C0486,Returning,South,Online,P050,Beauty Item 10,Beauty,2,35.54,0,71.08
+ORD-2432,2024-08-21,C0525,Returning,East,Mobile App,P018,Clothing Item 8,Clothing,3,76.87,0,230.61
+ORD-2433,2024-08-01,C0500,Returning,North,Mobile App,P039,Sports Item 9,Sports,3,158.56,0,475.68
+ORD-2434,2024-08-07,C0569,Returning,London,Mobile App,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-2435,2024-08-07,C0516,New,North,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-2436,2024-08-18,C0608,New,South,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-2437,2024-08-24,C0125,Returning,East,Online,P035,Sports Item 5,Sports,2,83.67,0,167.34
+ORD-2438,2024-08-13,C0185,VIP,London,In-Store,P031,Sports Item 1,Sports,2,142.59,0.05,285.18
+ORD-2439,2024-08-04,C0584,Returning,West,Online,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-2440,2024-08-17,C0254,Returning,London,In-Store,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-2441,2024-08-02,C0600,Returning,South,In-Store,P027,Home & Garden Item 7,Home & Garden,3,41.33,0,123.99
+ORD-2442,2024-08-18,C0183,Returning,West,Mobile App,P016,Clothing Item 6,Clothing,1,68.61,0.05,68.61
+ORD-2443,2024-08-04,C0270,Returning,East,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-2444,2024-08-07,C0637,Returning,East,Mobile App,P003,Electronics Item 3,Electronics,3,223.02,0,669.06
+ORD-2445,2024-08-16,C0401,Returning,North,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2446,2024-08-24,C0397,New,London,In-Store,P034,Sports Item 4,Sports,1,158.25,0.1,158.25
+ORD-2447,2024-08-17,C0315,Returning,London,Mobile App,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-2448,2024-08-11,C0283,Returning,London,In-Store,P009,Electronics Item 9,Electronics,1,284.43,0.05,284.43
+ORD-2449,2024-08-05,C0650,Returning,East,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2450,2024-08-15,C0331,Returning,South,Online,P030,Home & Garden Item 10,Home & Garden,2,158.86,0,317.72
+ORD-2451,2024-08-12,C0413,Returning,London,Mobile App,P018,Clothing Item 8,Clothing,1,69.18,0.1,69.18
+ORD-2452,2024-08-12,C0706,New,London,Online,P017,Clothing Item 7,Clothing,2,36.24,0.05,72.48
+ORD-2453,2024-08-05,C0701,Returning,North,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2454,2024-08-21,C0730,VIP,London,Online,P050,Beauty Item 10,Beauty,3,33.76,0.05,101.28
+ORD-2455,2024-08-22,C0729,New,London,Online,P001,Electronics Item 1,Electronics,2,350.62,0.15,701.24
+ORD-2456,2024-08-05,C0550,Returning,North,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-2457,2024-08-14,C0494,Returning,London,Online,P033,Sports Item 3,Sports,2,108.12,0,216.24
+ORD-2458,2024-08-23,C0319,Returning,East,Online,P034,Sports Item 4,Sports,1,175.83,0,175.83
+ORD-2459,2024-08-06,C0356,Returning,London,Mobile App,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2460,2024-08-22,C0577,Returning,North,Mobile App,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-2461,2024-08-25,C0483,New,London,In-Store,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-2462,2024-08-06,C0417,New,London,Mobile App,P013,Clothing Item 3,Clothing,1,17.79,0,17.79
+ORD-2463,2024-08-11,C0762,New,North,Online,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-2464,2024-08-09,C0685,New,London,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2465,2024-08-27,C0763,Returning,North,In-Store,P031,Sports Item 1,Sports,4,142.59,0.05,570.36
+ORD-2466,2024-08-25,C0281,New,West,Online,P024,Home & Garden Item 4,Home & Garden,1,50.18,0.1,50.18
+ORD-2467,2024-08-28,C0199,New,London,Online,P008,Electronics Item 8,Electronics,1,118.95,0.05,118.95
+ORD-2468,2024-08-28,C0788,Returning,West,Mobile App,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-2469,2024-08-28,C0628,VIP,London,Mobile App,P011,Clothing Item 1,Clothing,3,37.96,0,113.88
+ORD-2470,2024-08-01,C0613,VIP,London,Online,P043,Beauty Item 3,Beauty,2,25.95,0,51.9
+ORD-2471,2024-08-05,C0519,Returning,London,Online,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2472,2024-08-06,C0577,New,London,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2473,2024-09-19,C0741,Returning,London,Online,P006,Electronics Item 6,Electronics,1,431.88,0,431.88
+ORD-2474,2024-09-01,C0352,VIP,London,Mobile App,P014,Clothing Item 4,Clothing,2,35.88,0,71.76
+ORD-2475,2024-09-10,C0393,Returning,London,In-Store,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-2476,2024-09-06,C0402,New,South,In-Store,P027,Home & Garden Item 7,Home & Garden,1,37.2,0.1,37.2
+ORD-2477,2024-09-09,C0635,Returning,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2478,2024-09-15,C0315,Returning,London,In-Store,P011,Clothing Item 1,Clothing,1,34.16,0.1,34.16
+ORD-2479,2024-09-23,C0375,Returning,East,In-Store,P044,Beauty Item 4,Beauty,2,28.75,0.05,57.5
+ORD-2480,2024-09-03,C0774,New,West,Online,P014,Clothing Item 4,Clothing,1,35.88,0,35.88
+ORD-2481,2024-09-21,C0134,Returning,South,Online,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-2482,2024-09-11,C0291,VIP,London,In-Store,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2483,2024-09-12,C0545,Returning,South,In-Store,P012,Clothing Item 2,Clothing,2,64.66,0.05,129.32
+ORD-2484,2024-09-24,C0510,Returning,East,Mobile App,P017,Clothing Item 7,Clothing,2,36.24,0.05,72.48
+ORD-2485,2024-09-10,C0531,Returning,North,Mobile App,P015,Clothing Item 5,Clothing,2,74.92,0.1,149.84
+ORD-2486,2024-09-14,C0407,New,London,Mobile App,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2487,2024-09-20,C0779,New,London,Mobile App,P013,Clothing Item 3,Clothing,4,17.79,0,71.16
+ORD-2488,2024-09-11,C0569,VIP,London,Online,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-2489,2024-09-13,C0289,Returning,North,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2490,2024-09-08,C0588,Returning,London,In-Store,P047,Beauty Item 7,Beauty,1,15.36,0.1,15.36
+ORD-2491,2024-09-06,C0574,Returning,East,In-Store,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-2492,2024-09-23,C0434,New,South,Mobile App,P025,Home & Garden Item 5,Home & Garden,1,228.15,0.05,228.15
+ORD-2493,2024-09-10,C0700,Returning,London,In-Store,P028,Home & Garden Item 8,Home & Garden,2,42.24,0,84.48
+ORD-2494,2024-09-01,C0713,New,South,In-Store,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-2495,2024-09-25,C0545,New,East,Online,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-2496,2024-09-03,C0367,Returning,South,In-Store,P028,Home & Garden Item 8,Home & Garden,1,40.13,0.05,40.13
+ORD-2497,2024-09-14,C0203,New,North,Online,P034,Sports Item 4,Sports,3,175.83,0,527.49
+ORD-2498,2024-09-21,C0565,Returning,London,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2499,2024-09-01,C0749,Returning,West,Mobile App,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-2500,2024-09-04,C0647,Returning,London,Mobile App,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2501,2024-09-12,C0253,Returning,North,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2502,2024-09-01,C0565,Returning,South,Mobile App,P038,Sports Item 8,Sports,1,120.87,0,120.87
+ORD-2503,2024-09-14,C0713,New,North,Online,P008,Electronics Item 8,Electronics,3,125.21,0,375.63
+ORD-2504,2024-09-22,C0465,New,East,In-Store,P044,Beauty Item 4,Beauty,1,27.23,0.1,27.23
+ORD-2505,2024-09-14,C0644,Returning,North,Online,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2506,2024-09-24,C0541,Returning,East,Online,P035,Sports Item 5,Sports,1,79.49,0.05,79.49
+ORD-2507,2024-09-09,C0636,Returning,East,In-Store,P040,Sports Item 10,Sports,1,103.04,0.1,103.04
+ORD-2508,2024-09-19,C0203,Returning,East,Online,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-2509,2024-09-13,C0363,New,West,In-Store,P022,Home & Garden Item 2,Home & Garden,3,171.54,0.05,514.62
+ORD-2510,2024-09-24,C0410,Returning,London,Mobile App,P028,Home & Garden Item 8,Home & Garden,4,40.13,0.05,160.52
+ORD-2511,2024-09-20,C0320,Returning,West,Mobile App,P016,Clothing Item 6,Clothing,2,72.22,0,144.44
+ORD-2512,2024-09-25,C0719,Returning,London,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2513,2024-09-13,C0381,Returning,London,In-Store,P018,Clothing Item 8,Clothing,1,73.03,0.05,73.03
+ORD-2514,2024-09-09,C0432,New,East,Mobile App,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2515,2024-09-08,C0709,Returning,North,Online,P046,Beauty Item 6,Beauty,2,26.3,0,52.6
+ORD-2516,2024-09-11,C0573,Returning,West,In-Store,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-2517,2024-09-28,C0776,Returning,London,Online,P045,Beauty Item 5,Beauty,1,15.59,0,15.59
+ORD-2518,2024-09-28,C0642,New,West,Online,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-2519,2024-09-12,C0270,Returning,South,Mobile App,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-2520,2024-09-20,C0340,Returning,East,In-Store,P049,Beauty Item 9,Beauty,1,46.32,0.15,46.32
+ORD-2521,2024-09-13,C0316,Returning,London,Online,P039,Sports Item 9,Sports,3,158.56,0,475.68
+ORD-2522,2024-09-04,C0663,VIP,West,Online,P011,Clothing Item 1,Clothing,2,32.27,0.15,64.54
+ORD-2523,2024-09-14,C0780,Returning,East,Online,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-2524,2024-09-22,C0513,New,London,Mobile App,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-2525,2024-09-16,C0103,Returning,London,Online,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-2526,2024-09-18,C0768,Returning,London,Mobile App,P042,Beauty Item 2,Beauty,1,11.89,0.1,11.89
+ORD-2527,2024-09-14,C0615,Returning,London,Online,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2528,2024-09-03,C0193,Returning,West,In-Store,P002,Electronics Item 2,Electronics,1,88.36,0.05,88.36
+ORD-2529,2024-10-12,C0568,VIP,North,In-Store,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-2530,2024-10-12,C0400,Returning,London,Online,P031,Sports Item 1,Sports,3,135.09,0.1,405.27
+ORD-2531,2024-10-03,C0347,Returning,London,Online,P030,Home & Garden Item 10,Home & Garden,1,150.92,0.05,150.92
+ORD-2532,2024-10-26,C0263,VIP,North,In-Store,P042,Beauty Item 2,Beauty,1,12.55,0.05,12.55
+ORD-2533,2024-10-08,C0632,Returning,East,Mobile App,P001,Electronics Item 1,Electronics,2,391.88,0.05,783.76
+ORD-2534,2024-10-16,C0721,Returning,London,Online,P027,Home & Garden Item 7,Home & Garden,4,37.2,0.1,148.8
+ORD-2535,2024-10-21,C0140,Returning,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2536,2024-10-12,C0249,New,East,Mobile App,P041,Beauty Item 1,Beauty,2,59.32,0,118.64
+ORD-2537,2024-10-28,C0772,Returning,South,Mobile App,P049,Beauty Item 9,Beauty,2,51.77,0.05,103.54
+ORD-2538,2024-10-11,C0175,Returning,North,Online,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-2539,2024-10-15,C0561,Returning,London,In-Store,P016,Clothing Item 6,Clothing,2,68.61,0.05,137.22
+ORD-2540,2024-10-23,C0326,New,South,Online,P003,Electronics Item 3,Electronics,2,223.02,0,446.04
+ORD-2541,2024-10-12,C0550,Returning,West,In-Store,P020,Clothing Item 10,Clothing,3,14.9,0.05,44.7
+ORD-2542,2024-10-22,C0333,New,South,In-Store,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-2543,2024-10-01,C0629,Returning,London,In-Store,P010,Electronics Item 10,Electronics,2,90.72,0.05,181.44
+ORD-2544,2024-10-13,C0635,Returning,East,Mobile App,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2545,2024-10-12,C0488,New,East,Mobile App,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-2546,2024-10-01,C0222,New,London,Online,P015,Clothing Item 5,Clothing,1,83.24,0,83.24
+ORD-2547,2024-10-21,C0636,VIP,South,In-Store,P037,Sports Item 7,Sports,3,138.2,0.1,414.6
+ORD-2548,2024-10-08,C0168,Returning,London,Online,P003,Electronics Item 3,Electronics,1,223.02,0,223.02
+ORD-2549,2024-10-09,C0635,Returning,West,In-Store,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-2550,2024-10-08,C0567,New,South,Mobile App,P012,Clothing Item 2,Clothing,2,64.66,0.05,129.32
+ORD-2551,2024-10-06,C0235,VIP,North,In-Store,P036,Sports Item 6,Sports,1,105.04,0.05,105.04
+ORD-2552,2024-10-17,C0649,Returning,South,Online,P016,Clothing Item 6,Clothing,2,72.22,0,144.44
+ORD-2553,2024-10-26,C0302,New,North,Mobile App,P005,Electronics Item 5,Electronics,1,462.97,0,462.97
+ORD-2554,2024-10-04,C0214,Returning,West,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2555,2024-10-24,C0100,Returning,London,Mobile App,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-2556,2024-10-09,C0760,New,London,In-Store,P032,Sports Item 2,Sports,2,138.11,0,276.22
+ORD-2557,2024-10-10,C0286,Returning,South,In-Store,P022,Home & Garden Item 2,Home & Garden,1,180.57,0,180.57
+ORD-2558,2024-10-16,C0542,New,North,Mobile App,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-2559,2024-10-22,C0298,VIP,South,Mobile App,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2560,2024-10-25,C0205,Returning,North,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2561,2024-10-22,C0275,Returning,South,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-2562,2024-10-28,C0375,Returning,North,In-Store,P021,Home & Garden Item 1,Home & Garden,4,174.54,0.15,698.16
+ORD-2563,2024-10-08,C0422,VIP,London,In-Store,P020,Clothing Item 10,Clothing,1,14.9,0.05,14.9
+ORD-2564,2024-10-15,C0462,VIP,South,In-Store,P049,Beauty Item 9,Beauty,1,51.77,0.05,51.77
+ORD-2565,2024-10-21,C0777,New,London,Mobile App,P050,Beauty Item 10,Beauty,1,31.99,0.1,31.99
+ORD-2566,2024-10-23,C0673,Returning,South,Mobile App,P002,Electronics Item 2,Electronics,1,88.36,0.05,88.36
+ORD-2567,2024-10-24,C0264,New,South,Online,P033,Sports Item 3,Sports,1,108.12,0,108.12
+ORD-2568,2024-10-11,C0775,New,London,Mobile App,P038,Sports Item 8,Sports,1,102.74,0.15,102.74
+ORD-2569,2024-10-13,C0160,Returning,London,Mobile App,P032,Sports Item 2,Sports,1,117.39,0.15,117.39
+ORD-2570,2024-10-04,C0237,New,North,Online,P035,Sports Item 5,Sports,1,75.3,0.1,75.3
+ORD-2571,2024-10-24,C0406,New,North,Mobile App,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2572,2024-10-19,C0670,Returning,South,Online,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-2573,2024-10-17,C0421,Returning,London,In-Store,P009,Electronics Item 9,Electronics,2,284.43,0.05,568.86
+ORD-2574,2024-10-28,C0571,Returning,East,Mobile App,P048,Beauty Item 8,Beauty,3,29.46,0,88.38
+ORD-2575,2024-10-12,C0757,New,South,In-Store,P046,Beauty Item 6,Beauty,1,23.67,0.1,23.67
+ORD-2576,2024-10-14,C0482,VIP,East,Mobile App,P004,Electronics Item 4,Electronics,3,196.07,0,588.21
+ORD-2577,2024-10-01,C0389,Returning,West,Mobile App,P033,Sports Item 3,Sports,3,108.12,0,324.36
+ORD-2578,2024-10-19,C0644,Returning,South,Online,P005,Electronics Item 5,Electronics,2,393.52,0.15,787.04
+ORD-2579,2024-10-06,C0295,Returning,London,Mobile App,P006,Electronics Item 6,Electronics,2,431.88,0,863.76
+ORD-2580,2024-10-25,C0438,New,North,In-Store,P018,Clothing Item 8,Clothing,1,69.18,0.1,69.18
+ORD-2581,2024-10-03,C0121,Returning,South,In-Store,P030,Home & Garden Item 10,Home & Garden,1,142.97,0.1,142.97
+ORD-2582,2024-10-13,C0365,Returning,West,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-2583,2024-10-28,C0463,VIP,South,In-Store,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-2584,2024-10-23,C0646,New,London,Online,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-2585,2024-10-20,C0422,Returning,London,Online,P009,Electronics Item 9,Electronics,1,254.49,0.15,254.49
+ORD-2586,2024-10-08,C0322,VIP,London,Online,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-2587,2024-10-25,C0313,New,East,Online,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-2588,2024-10-13,C0279,New,North,In-Store,P013,Clothing Item 3,Clothing,1,16.01,0.1,16.01
+ORD-2589,2024-10-17,C0466,Returning,London,In-Store,P008,Electronics Item 8,Electronics,1,112.69,0.1,112.69
+ORD-2590,2024-10-24,C0361,Returning,London,Online,P014,Clothing Item 4,Clothing,4,34.09,0.05,136.36
+ORD-2591,2024-10-17,C0469,New,North,In-Store,P001,Electronics Item 1,Electronics,1,371.25,0.1,371.25
+ORD-2592,2024-10-10,C0499,Returning,London,In-Store,P042,Beauty Item 2,Beauty,1,11.23,0.15,11.23
+ORD-2593,2024-10-16,C0354,New,North,Mobile App,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-2594,2024-10-06,C0710,New,West,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2595,2024-10-26,C0631,New,South,In-Store,P019,Clothing Item 9,Clothing,1,99.99,0,99.99
+ORD-2596,2024-10-05,C0130,Returning,London,Mobile App,P012,Clothing Item 2,Clothing,1,61.25,0.1,61.25
+ORD-2597,2024-10-16,C0126,Returning,South,Online,P024,Home & Garden Item 4,Home & Garden,3,55.76,0,167.28
+ORD-2598,2024-10-11,C0712,Returning,North,In-Store,P048,Beauty Item 8,Beauty,3,26.51,0.1,79.53
+ORD-2599,2024-10-24,C0167,Returning,West,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2600,2024-10-04,C0752,Returning,London,In-Store,P027,Home & Garden Item 7,Home & Garden,3,41.33,0,123.99
+ORD-2601,2024-10-01,C0198,Returning,South,In-Store,P017,Clothing Item 7,Clothing,1,36.24,0.05,36.24
+ORD-2602,2024-10-16,C0246,New,West,Mobile App,P037,Sports Item 7,Sports,1,153.56,0,153.56
+ORD-2603,2024-10-08,C0289,New,London,In-Store,P046,Beauty Item 6,Beauty,1,23.67,0.1,23.67
+ORD-2604,2024-10-24,C0373,Returning,London,Online,P030,Home & Garden Item 10,Home & Garden,2,158.86,0,317.72
+ORD-2605,2024-10-25,C0135,VIP,London,Online,P024,Home & Garden Item 4,Home & Garden,2,55.76,0,111.52
+ORD-2606,2024-10-24,C0749,New,London,Online,P004,Electronics Item 4,Electronics,2,166.66,0.15,333.32
+ORD-2607,2024-10-02,C0452,Returning,London,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-2608,2024-10-07,C0369,Returning,London,Mobile App,P037,Sports Item 7,Sports,1,130.53,0.15,130.53
+ORD-2609,2024-10-18,C0361,VIP,East,In-Store,P042,Beauty Item 2,Beauty,2,11.89,0.1,23.78
+ORD-2610,2024-10-11,C0369,Returning,London,In-Store,P036,Sports Item 6,Sports,1,99.51,0.1,99.51
+ORD-2611,2024-10-03,C0213,Returning,London,In-Store,P002,Electronics Item 2,Electronics,4,93.01,0,372.04
+ORD-2612,2024-10-04,C0184,VIP,West,Online,P023,Home & Garden Item 3,Home & Garden,1,98.26,0,98.26
+ORD-2613,2024-10-28,C0117,New,London,Online,P033,Sports Item 3,Sports,1,97.31,0.1,97.31
+ORD-2614,2024-10-07,C0148,Returning,London,Online,P039,Sports Item 9,Sports,2,158.56,0,317.12
+ORD-2615,2024-11-08,C0749,New,London,Mobile App,P011,Clothing Item 1,Clothing,1,37.96,0,37.96
+ORD-2616,2024-11-28,C0534,VIP,London,Mobile App,P049,Beauty Item 9,Beauty,2,54.5,0,109.0
+ORD-2617,2024-11-28,C0587,VIP,South,Online,P026,Home & Garden Item 6,Home & Garden,1,87.68,0.1,87.68
+ORD-2618,2024-11-15,C0727,Returning,South,In-Store,P020,Clothing Item 10,Clothing,1,14.9,0.05,14.9
+ORD-2619,2024-11-20,C0348,New,London,Online,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2620,2024-11-13,C0382,New,London,In-Store,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2621,2024-11-05,C0245,New,London,Online,P048,Beauty Item 8,Beauty,2,27.99,0.05,55.98
+ORD-2622,2024-11-22,C0743,New,South,Online,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2623,2024-11-20,C0449,New,East,In-Store,P020,Clothing Item 10,Clothing,2,14.9,0.05,29.8
+ORD-2624,2024-11-09,C0598,Returning,London,Online,P017,Clothing Item 7,Clothing,1,38.15,0,38.15
+ORD-2625,2024-11-25,C0780,Returning,South,In-Store,P006,Electronics Item 6,Electronics,4,410.29,0.05,1641.16
+ORD-2626,2024-11-16,C0382,Returning,London,Mobile App,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2627,2024-11-09,C0203,New,London,Online,P043,Beauty Item 3,Beauty,3,22.06,0.15,66.18
+ORD-2628,2024-11-23,C0599,New,London,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2629,2024-11-18,C0704,Returning,London,In-Store,P039,Sports Item 9,Sports,1,142.7,0.1,142.7
+ORD-2630,2024-11-27,C0694,New,London,Mobile App,P037,Sports Item 7,Sports,1,130.53,0.15,130.53
+ORD-2631,2024-11-22,C0571,Returning,London,In-Store,P026,Home & Garden Item 6,Home & Garden,2,92.55,0.05,185.1
+ORD-2632,2024-11-19,C0785,Returning,London,Online,P026,Home & Garden Item 6,Home & Garden,2,92.55,0.05,185.1
+ORD-2633,2024-11-01,C0129,VIP,South,Online,P041,Beauty Item 1,Beauty,3,59.32,0,177.96
+ORD-2634,2024-11-24,C0354,VIP,East,Mobile App,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2635,2024-11-09,C0264,Returning,East,Online,P030,Home & Garden Item 10,Home & Garden,2,150.92,0.05,301.84
+ORD-2636,2024-11-07,C0276,Returning,West,Mobile App,P042,Beauty Item 2,Beauty,1,13.21,0,13.21
+ORD-2637,2024-11-28,C0333,VIP,West,Online,P023,Home & Garden Item 3,Home & Garden,2,93.35,0.05,186.7
+ORD-2638,2024-11-11,C0754,Returning,London,Online,P047,Beauty Item 7,Beauty,1,17.07,0,17.07
+ORD-2639,2024-11-06,C0470,Returning,London,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2640,2024-11-25,C0757,VIP,North,Online,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-2641,2024-11-18,C0712,New,South,In-Store,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-2642,2024-11-22,C0494,New,East,Online,P046,Beauty Item 6,Beauty,1,26.3,0,26.3
+ORD-2643,2024-11-04,C0141,New,London,In-Store,P019,Clothing Item 9,Clothing,2,84.99,0.15,169.98
+ORD-2644,2024-11-08,C0331,New,West,In-Store,P018,Clothing Item 8,Clothing,1,73.03,0.05,73.03
+ORD-2645,2024-11-15,C0594,VIP,London,Online,P001,Electronics Item 1,Electronics,1,350.62,0.15,350.62
+ORD-2646,2024-11-27,C0689,Returning,East,In-Store,P037,Sports Item 7,Sports,1,145.88,0.05,145.88
+ORD-2647,2024-11-13,C0340,VIP,London,In-Store,P024,Home & Garden Item 4,Home & Garden,2,55.76,0,111.52
+ORD-2648,2024-11-11,C0352,VIP,West,Online,P045,Beauty Item 5,Beauty,1,14.03,0.1,14.03
+ORD-2649,2024-11-26,C0718,New,West,Online,P033,Sports Item 3,Sports,2,108.12,0,216.24
+ORD-2650,2024-11-08,C0154,New,London,In-Store,P042,Beauty Item 2,Beauty,4,11.89,0.1,47.56
+ORD-2651,2024-11-15,C0765,Returning,London,In-Store,P028,Home & Garden Item 8,Home & Garden,1,35.9,0.15,35.9
+ORD-2652,2024-11-02,C0683,Returning,London,In-Store,P046,Beauty Item 6,Beauty,1,24.98,0.05,24.98
+ORD-2653,2024-11-09,C0505,New,London,In-Store,P046,Beauty Item 6,Beauty,2,24.98,0.05,49.96
+ORD-2654,2024-11-07,C0620,Returning,London,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2655,2024-11-14,C0466,New,North,In-Store,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-2656,2024-11-19,C0299,New,North,Mobile App,P040,Sports Item 10,Sports,1,114.49,0,114.49
+ORD-2657,2024-11-08,C0222,VIP,London,Mobile App,P012,Clothing Item 2,Clothing,3,68.06,0,204.18
+ORD-2658,2024-11-11,C0490,VIP,North,Mobile App,P037,Sports Item 7,Sports,2,145.88,0.05,291.76
+ORD-2659,2024-11-23,C0358,Returning,East,Mobile App,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2660,2024-11-16,C0447,Returning,North,Online,P013,Clothing Item 3,Clothing,1,15.12,0.15,15.12
+ORD-2661,2024-11-15,C0197,Returning,London,In-Store,P002,Electronics Item 2,Electronics,3,88.36,0.05,265.08
+ORD-2662,2024-11-06,C0681,New,North,Mobile App,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2663,2024-11-19,C0323,New,East,Online,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-2664,2024-11-12,C0281,Returning,North,In-Store,P010,Electronics Item 10,Electronics,2,85.94,0.1,171.88
+ORD-2665,2024-11-17,C0223,VIP,North,Mobile App,P002,Electronics Item 2,Electronics,2,83.71,0.1,167.42
+ORD-2666,2024-11-26,C0202,Returning,London,Mobile App,P007,Electronics Item 7,Electronics,1,543.93,0,543.93
+ORD-2667,2024-11-16,C0661,VIP,South,Online,P040,Sports Item 10,Sports,3,103.04,0.1,309.12
+ORD-2668,2024-11-27,C0602,New,East,In-Store,P008,Electronics Item 8,Electronics,2,125.21,0,250.42
+ORD-2669,2024-11-07,C0775,VIP,London,Online,P004,Electronics Item 4,Electronics,3,176.46,0.1,529.38
+ORD-2670,2024-11-23,C0644,Returning,London,In-Store,P034,Sports Item 4,Sports,1,158.25,0.1,158.25
+ORD-2671,2024-11-17,C0741,New,East,In-Store,P013,Clothing Item 3,Clothing,1,16.9,0.05,16.9
+ORD-2672,2024-11-14,C0724,Returning,East,Online,P032,Sports Item 2,Sports,1,138.11,0,138.11
+ORD-2673,2024-11-13,C0142,New,South,Mobile App,P050,Beauty Item 10,Beauty,1,33.76,0.05,33.76
+ORD-2674,2024-11-07,C0421,New,London,Online,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-2675,2024-11-24,C0800,Returning,North,Online,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2676,2024-11-28,C0568,New,East,In-Store,P012,Clothing Item 2,Clothing,1,64.66,0.05,64.66
+ORD-2677,2024-11-06,C0146,Returning,London,In-Store,P005,Electronics Item 5,Electronics,2,439.82,0.05,879.64
+ORD-2678,2024-11-13,C0281,VIP,South,In-Store,P019,Clothing Item 9,Clothing,1,89.99,0.1,89.99
+ORD-2679,2024-11-13,C0784,New,London,Online,P026,Home & Garden Item 6,Home & Garden,1,97.42,0,97.42
+ORD-2680,2024-11-09,C0769,VIP,London,In-Store,P037,Sports Item 7,Sports,2,138.2,0.1,276.4
+ORD-2681,2024-11-24,C0294,New,London,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2682,2024-11-27,C0559,Returning,London,Online,P001,Electronics Item 1,Electronics,2,412.5,0,825.0
+ORD-2683,2024-11-05,C0168,Returning,London,Online,P041,Beauty Item 1,Beauty,1,59.32,0,59.32
+ORD-2684,2024-11-06,C0507,VIP,West,Online,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-2685,2024-11-10,C0306,Returning,West,Online,P037,Sports Item 7,Sports,1,145.88,0.05,145.88
+ORD-2686,2024-11-03,C0138,New,West,In-Store,P009,Electronics Item 9,Electronics,1,299.4,0,299.4
+ORD-2687,2024-11-27,C0548,Returning,East,Online,P045,Beauty Item 5,Beauty,2,15.59,0,31.18
+ORD-2688,2024-11-24,C0425,Returning,North,In-Store,P003,Electronics Item 3,Electronics,2,200.72,0.1,401.44
+ORD-2689,2024-11-02,C0573,New,West,Mobile App,P022,Home & Garden Item 2,Home & Garden,3,180.57,0,541.71
+ORD-2690,2024-11-07,C0288,New,London,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-2691,2024-11-21,C0394,Returning,South,In-Store,P029,Home & Garden Item 9,Home & Garden,1,193.43,0.1,193.43
+ORD-2692,2024-11-18,C0733,Returning,North,In-Store,P021,Home & Garden Item 1,Home & Garden,1,195.07,0.05,195.07
+ORD-2693,2024-11-24,C0106,Returning,North,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,50.18,0.1,50.18
+ORD-2694,2024-11-13,C0743,New,North,Online,P025,Home & Garden Item 5,Home & Garden,2,240.16,0,480.32
+ORD-2695,2024-11-02,C0495,Returning,West,Online,P042,Beauty Item 2,Beauty,2,13.21,0,26.42
+ORD-2696,2024-11-10,C0751,New,London,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-2697,2024-11-15,C0752,New,East,Mobile App,P030,Home & Garden Item 10,Home & Garden,1,158.86,0,158.86
+ORD-2698,2024-11-24,C0407,New,North,Mobile App,P017,Clothing Item 7,Clothing,3,38.15,0,114.45
+ORD-2699,2024-11-05,C0741,New,North,Online,P035,Sports Item 5,Sports,3,71.12,0.15,213.36
+ORD-2700,2024-11-12,C0574,VIP,South,Online,P027,Home & Garden Item 7,Home & Garden,1,41.33,0,41.33
+ORD-2701,2024-11-12,C0299,New,South,In-Store,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-2702,2024-11-28,C0518,Returning,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,3,55.76,0,167.28
+ORD-2703,2024-11-12,C0738,Returning,London,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2704,2024-11-14,C0542,VIP,North,Online,P036,Sports Item 6,Sports,3,105.04,0.05,315.12
+ORD-2705,2024-11-06,C0796,New,London,Online,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-2706,2024-11-19,C0233,Returning,London,In-Store,P037,Sports Item 7,Sports,2,153.56,0,307.12
+ORD-2707,2024-11-25,C0792,VIP,London,Online,P049,Beauty Item 9,Beauty,2,51.77,0.05,103.54
+ORD-2708,2024-11-04,C0192,Returning,London,Online,P001,Electronics Item 1,Electronics,3,371.25,0.1,1113.75
+ORD-2709,2024-11-11,C0471,VIP,London,Online,P048,Beauty Item 8,Beauty,1,29.46,0,29.46
+ORD-2710,2024-11-20,C0675,New,London,In-Store,P029,Home & Garden Item 9,Home & Garden,1,204.17,0.05,204.17
+ORD-2711,2024-11-06,C0675,Returning,London,Online,P027,Home & Garden Item 7,Home & Garden,1,37.2,0.1,37.2
+ORD-2712,2024-11-18,C0250,Returning,London,In-Store,P018,Clothing Item 8,Clothing,2,69.18,0.1,138.36
+ORD-2713,2024-11-15,C0700,Returning,North,Online,P025,Home & Garden Item 5,Home & Garden,1,240.16,0,240.16
+ORD-2714,2024-11-23,C0603,VIP,London,Online,P029,Home & Garden Item 9,Home & Garden,2,214.92,0,429.84
+ORD-2715,2024-12-22,C0407,New,West,Mobile App,P006,Electronics Item 6,Electronics,3,431.88,0,1295.64
+ORD-2716,2024-12-22,C0185,New,East,Online,P043,Beauty Item 3,Beauty,1,24.65,0.05,24.65
+ORD-2717,2024-12-12,C0473,VIP,London,Mobile App,P002,Electronics Item 2,Electronics,2,93.01,0,186.02
+ORD-2718,2024-12-28,C0764,New,South,In-Store,P034,Sports Item 4,Sports,3,175.83,0,527.49
+ORD-2719,2024-12-08,C0772,VIP,London,Online,P028,Home & Garden Item 8,Home & Garden,1,42.24,0,42.24
+ORD-2720,2024-12-15,C0687,Returning,London,Online,P003,Electronics Item 3,Electronics,1,189.57,0.15,189.57
+ORD-2721,2024-12-01,C0484,Returning,South,Online,P031,Sports Item 1,Sports,1,150.1,0,150.1
+ORD-2722,2024-12-11,C0665,Returning,East,In-Store,P028,Home & Garden Item 8,Home & Garden,1,38.02,0.1,38.02
+ORD-2723,2024-12-07,C0426,Returning,West,Online,P029,Home & Garden Item 9,Home & Garden,3,214.92,0,644.76
+ORD-2724,2024-12-28,C0482,New,West,Online,P009,Electronics Item 9,Electronics,2,299.4,0,598.8
+ORD-2725,2024-12-03,C0449,Returning,North,Mobile App,P050,Beauty Item 10,Beauty,1,35.54,0,35.54
+ORD-2726,2024-12-28,C0438,Returning,London,Online,P038,Sports Item 8,Sports,2,108.78,0.1,217.56
+ORD-2727,2024-12-26,C0193,New,London,In-Store,P004,Electronics Item 4,Electronics,2,186.27,0.05,372.54
+ORD-2728,2024-12-23,C0428,New,London,Online,P044,Beauty Item 4,Beauty,1,30.26,0,30.26
+ORD-2729,2024-12-21,C0792,Returning,West,In-Store,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-2730,2024-12-19,C0369,VIP,London,Online,P012,Clothing Item 2,Clothing,1,68.06,0,68.06
+ORD-2731,2024-12-05,C0429,New,London,In-Store,P013,Clothing Item 3,Clothing,2,16.9,0.05,33.8
+ORD-2732,2024-12-25,C0755,Returning,London,Online,P041,Beauty Item 1,Beauty,3,59.32,0,177.96
+ORD-2733,2024-12-10,C0799,Returning,South,Online,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2734,2024-12-09,C0734,Returning,South,Online,P004,Electronics Item 4,Electronics,1,196.07,0,196.07
+ORD-2735,2024-12-25,C0790,VIP,London,Online,P049,Beauty Item 9,Beauty,3,54.5,0,163.5
+ORD-2736,2024-12-03,C0682,VIP,South,Mobile App,P024,Home & Garden Item 4,Home & Garden,2,52.97,0.05,105.94
+ORD-2737,2024-12-09,C0600,Returning,London,Online,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2738,2024-12-11,C0572,Returning,West,In-Store,P015,Clothing Item 5,Clothing,2,83.24,0,166.48
+ORD-2739,2024-12-11,C0245,Returning,London,Mobile App,P026,Home & Garden Item 6,Home & Garden,1,87.68,0.1,87.68
+ORD-2740,2024-12-24,C0747,Returning,London,Online,P002,Electronics Item 2,Electronics,3,88.36,0.05,265.08
+ORD-2741,2024-12-05,C0322,VIP,East,Online,P043,Beauty Item 3,Beauty,3,25.95,0,77.85
+ORD-2742,2024-12-04,C0662,Returning,North,In-Store,P018,Clothing Item 8,Clothing,1,76.87,0,76.87
+ORD-2743,2024-12-09,C0781,Returning,South,In-Store,P047,Beauty Item 7,Beauty,1,15.36,0.1,15.36
+ORD-2744,2024-12-02,C0631,New,East,Online,P021,Home & Garden Item 1,Home & Garden,2,195.07,0.05,390.14
+ORD-2745,2024-12-16,C0418,Returning,London,Online,P001,Electronics Item 1,Electronics,4,391.88,0.05,1567.52
+ORD-2746,2024-12-22,C0231,VIP,London,In-Store,P039,Sports Item 9,Sports,1,150.63,0.05,150.63
+ORD-2747,2024-12-12,C0339,Returning,West,In-Store,P002,Electronics Item 2,Electronics,1,93.01,0,93.01
+ORD-2748,2024-12-28,C0299,Returning,London,In-Store,P031,Sports Item 1,Sports,2,142.59,0.05,285.18
+ORD-2749,2024-12-05,C0342,Returning,London,Mobile App,P037,Sports Item 7,Sports,4,153.56,0,614.24
+ORD-2750,2024-12-27,C0251,Returning,London,In-Store,P031,Sports Item 1,Sports,3,135.09,0.1,405.27
+ORD-2751,2024-12-20,C0560,New,South,In-Store,P030,Home & Garden Item 10,Home & Garden,2,142.97,0.1,285.94
+ORD-2752,2024-12-13,C0585,Returning,London,Mobile App,P018,Clothing Item 8,Clothing,2,76.87,0,153.74
+ORD-2753,2024-12-08,C0379,New,South,Online,P023,Home & Garden Item 3,Home & Garden,2,98.26,0,196.52
+ORD-2754,2024-12-11,C0711,New,West,Online,P035,Sports Item 5,Sports,1,75.3,0.1,75.3
+ORD-2755,2024-12-20,C0485,New,North,In-Store,P048,Beauty Item 8,Beauty,3,27.99,0.05,83.97
+ORD-2756,2024-12-14,C0767,New,London,Mobile App,P020,Clothing Item 10,Clothing,1,15.68,0,15.68
+ORD-2757,2024-12-21,C0491,Returning,London,Online,P030,Home & Garden Item 10,Home & Garden,2,135.03,0.15,270.06
+ORD-2758,2024-12-18,C0564,Returning,North,In-Store,P021,Home & Garden Item 1,Home & Garden,1,205.34,0,205.34
+ORD-2759,2024-12-10,C0477,Returning,North,Online,P002,Electronics Item 2,Electronics,1,83.71,0.1,83.71
+ORD-2760,2024-12-05,C0727,New,South,In-Store,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-2761,2024-12-27,C0235,New,London,In-Store,P021,Home & Garden Item 1,Home & Garden,2,184.81,0.1,369.62
+ORD-2762,2024-12-16,C0194,Returning,North,Online,P010,Electronics Item 10,Electronics,1,95.49,0,95.49
+ORD-2763,2024-12-25,C0658,Returning,East,Online,P006,Electronics Item 6,Electronics,1,410.29,0.05,410.29
+ORD-2764,2024-12-02,C0262,New,West,In-Store,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2765,2024-12-04,C0153,Returning,London,Mobile App,P015,Clothing Item 5,Clothing,1,79.08,0.05,79.08
+ORD-2766,2024-12-21,C0240,VIP,London,Online,P003,Electronics Item 3,Electronics,1,211.87,0.05,211.87
+ORD-2767,2024-12-17,C0604,Returning,South,Online,P041,Beauty Item 1,Beauty,2,59.32,0,118.64
+ORD-2768,2024-12-01,C0603,New,London,In-Store,P036,Sports Item 6,Sports,1,110.57,0,110.57
+ORD-2769,2024-12-01,C0255,Returning,East,Online,P024,Home & Garden Item 4,Home & Garden,1,50.18,0.1,50.18
+ORD-2770,2024-12-18,C0306,New,North,In-Store,P040,Sports Item 10,Sports,1,108.77,0.05,108.77
+ORD-2771,2024-12-25,C0562,Returning,London,Online,P021,Home & Garden Item 1,Home & Garden,3,205.34,0,616.02
+ORD-2772,2024-12-01,C0142,New,East,Mobile App,P043,Beauty Item 3,Beauty,1,25.95,0,25.95
+ORD-2773,2024-12-13,C0790,VIP,London,In-Store,P014,Clothing Item 4,Clothing,1,34.09,0.05,34.09
+ORD-2774,2024-12-07,C0358,New,London,Mobile App,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-2775,2024-12-07,C0497,New,West,Online,P014,Clothing Item 4,Clothing,2,32.29,0.1,64.58
+ORD-2776,2024-12-24,C0711,Returning,South,Mobile App,P039,Sports Item 9,Sports,2,142.7,0.1,285.4
+ORD-2777,2024-12-10,C0151,New,London,In-Store,P016,Clothing Item 6,Clothing,1,72.22,0,72.22
+ORD-2778,2024-12-28,C0263,Returning,North,Online,P001,Electronics Item 1,Electronics,1,412.5,0,412.5
+ORD-2779,2024-12-04,C0386,Returning,North,Online,P013,Clothing Item 3,Clothing,4,16.9,0.05,67.6
+ORD-2780,2024-12-14,C0309,New,London,Online,P003,Electronics Item 3,Electronics,3,223.02,0,669.06
+ORD-2781,2024-12-04,C0215,New,London,In-Store,P044,Beauty Item 4,Beauty,2,27.23,0.1,54.46
+ORD-2782,2024-12-03,C0164,Returning,London,In-Store,P038,Sports Item 8,Sports,2,120.87,0,241.74
+ORD-2783,2024-12-24,C0576,Returning,London,Online,P026,Home & Garden Item 6,Home & Garden,2,97.42,0,194.84
+ORD-2784,2024-12-14,C0388,VIP,North,Online,P003,Electronics Item 3,Electronics,2,189.57,0.15,379.14
+ORD-2785,2024-12-24,C0558,New,East,Mobile App,P002,Electronics Item 2,Electronics,2,79.06,0.15,158.12
+ORD-2786,2024-12-26,C0337,Returning,North,In-Store,P037,Sports Item 7,Sports,3,138.2,0.1,414.6
+ORD-2787,2024-12-23,C0657,VIP,London,Online,P024,Home & Garden Item 4,Home & Garden,1,55.76,0,55.76
+ORD-2788,2024-12-06,C0455,Returning,East,Mobile App,P047,Beauty Item 7,Beauty,2,17.07,0,34.14
+ORD-2789,2024-12-14,C0788,New,North,Online,P030,Home & Garden Item 10,Home & Garden,4,150.92,0.05,603.68
+ORD-2790,2024-12-25,C0440,VIP,London,In-Store,P027,Home & Garden Item 7,Home & Garden,1,39.26,0.05,39.26
+ORD-2791,2024-12-12,C0740,Returning,London,In-Store,P035,Sports Item 5,Sports,3,83.67,0,251.01
+ORD-2792,2024-12-05,C0310,VIP,West,In-Store,P048,Beauty Item 8,Beauty,1,27.99,0.05,27.99
+ORD-2793,2024-12-27,C0632,Returning,London,Online,P027,Home & Garden Item 7,Home & Garden,3,35.13,0.15,105.39
+ORD-2794,2024-12-04,C0442,New,West,Online,P036,Sports Item 6,Sports,2,110.57,0,221.14
+ORD-2795,2024-12-16,C0690,Returning,North,In-Store,P024,Home & Garden Item 4,Home & Garden,1,52.97,0.05,52.97
+ORD-2796,2024-12-12,C0292,Returning,London,In-Store,P007,Electronics Item 7,Electronics,1,516.73,0.05,516.73
+ORD-2797,2024-12-23,C0413,VIP,North,Mobile App,P033,Sports Item 3,Sports,2,108.12,0,216.24

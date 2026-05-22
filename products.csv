@@ -1,0 +1,51 @@
+product_id,product_name,category,base_price
+P001,Electronics Item 1,Electronics,412.5
+P002,Electronics Item 2,Electronics,93.01
+P003,Electronics Item 3,Electronics,223.02
+P004,Electronics Item 4,Electronics,196.07
+P005,Electronics Item 5,Electronics,462.97
+P006,Electronics Item 6,Electronics,431.88
+P007,Electronics Item 7,Electronics,543.93
+P008,Electronics Item 8,Electronics,125.21
+P009,Electronics Item 9,Electronics,299.4
+P010,Electronics Item 10,Electronics,95.49
+P011,Clothing Item 1,Clothing,37.96
+P012,Clothing Item 2,Clothing,68.06
+P013,Clothing Item 3,Clothing,17.79
+P014,Clothing Item 4,Clothing,35.88
+P015,Clothing Item 5,Clothing,83.24
+P016,Clothing Item 6,Clothing,72.22
+P017,Clothing Item 7,Clothing,38.15
+P018,Clothing Item 8,Clothing,76.87
+P019,Clothing Item 9,Clothing,99.99
+P020,Clothing Item 10,Clothing,15.68
+P021,Home & Garden Item 1,Home & Garden,205.34
+P022,Home & Garden Item 2,Home & Garden,180.57
+P023,Home & Garden Item 3,Home & Garden,98.26
+P024,Home & Garden Item 4,Home & Garden,55.76
+P025,Home & Garden Item 5,Home & Garden,240.16
+P026,Home & Garden Item 6,Home & Garden,97.42
+P027,Home & Garden Item 7,Home & Garden,41.33
+P028,Home & Garden Item 8,Home & Garden,42.24
+P029,Home & Garden Item 9,Home & Garden,214.92
+P030,Home & Garden Item 10,Home & Garden,158.86
+P031,Sports Item 1,Sports,150.1
+P032,Sports Item 2,Sports,138.11
+P033,Sports Item 3,Sports,108.12
+P034,Sports Item 4,Sports,175.83
+P035,Sports Item 5,Sports,83.67
+P036,Sports Item 6,Sports,110.57
+P037,Sports Item 7,Sports,153.56
+P038,Sports Item 8,Sports,120.87
+P039,Sports Item 9,Sports,158.56
+P040,Sports Item 10,Sports,114.49
+P041,Beauty Item 1,Beauty,59.32
+P042,Beauty Item 2,Beauty,13.21
+P043,Beauty Item 3,Beauty,25.95
+P044,Beauty Item 4,Beauty,30.26
+P045,Beauty Item 5,Beauty,15.59
+P046,Beauty Item 6,Beauty,26.3
+P047,Beauty Item 7,Beauty,17.07
+P048,Beauty Item 8,Beauty,29.46
+P049,Beauty Item 9,Beauty,54.5
+P050,Beauty Item 10,Beauty,35.54
